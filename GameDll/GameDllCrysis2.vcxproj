@@ -1,0 +1,1644 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="DebugPS3|Win32">
+      <Configuration>DebugPS3</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="DebugPS3|x64">
+      <Configuration>DebugPS3</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ProfilePS3|Win32">
+      <Configuration>ProfilePS3</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="ProfilePS3|x64">
+      <Configuration>ProfilePS3</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Profile|Win32">
+      <Configuration>Profile</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Profile|x64">
+      <Configuration>Profile</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <ProjectName>CryGameCrysis2</ProjectName>
+    <ProjectGuid>{2652EA4E-BB2C-4DDC-BFD9-89FFC50A4403}</ProjectGuid>
+    <RootNamespace>CryGameCrysis2</RootNamespace>
+    <SccProjectName>Perforce Project</SccProjectName>
+    <SccLocalPath>.</SccLocalPath>
+    <SccProvider>MSSCCI:Perforce SCM</SccProvider>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v100</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ProfilePS3|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Profile|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v100</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DebugPS3|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v100</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v100</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ProfilePS3|x64'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Profile|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v100</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DebugPS3|x64'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v100</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+    <Import Project="..\..\Solutions\UserDebugSettings.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='ProfilePS3|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+    <Import Project="..\..\Solutions\UserDebugSettings.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Profile|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+    <Import Project="..\..\Solutions\UserDebugSettings.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='DebugPS3|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+    <Import Project="..\..\Solutions\UserDebugSettings.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+    <Import Project="..\..\Solutions\UserDebugSettings.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='ProfilePS3|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+    <Import Project="..\..\Solutions\UserDebugSettings.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Profile|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+    <Import Project="..\..\Solutions\UserDebugSettings.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='DebugPS3|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+    <Import Project="..\..\Solutions\UserDebugSettings.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+    <Import Project="..\..\Solutions\UserDebugSettings.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>17.0.36109.1</_ProjectFileVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>$(SolutionDir)..\Bin32\</OutDir>
+    <IntDir>$(SolutionDir)..\BinTemp\$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(SolutionDir)..\Bin64\</OutDir>
+    <IntDir>$(SolutionDir)..\BinTemp\$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DebugPS3|Win32'">
+    <OutDir>$(SolutionDir)$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+    <NMakeBuildCommandLine>$(SolutionDir)/../Tools/Make/Tools/build.bat $(SolutionDir)/../.. $(ProjectDir) $(ProjectName) PS3-debug $(Configuration)</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(SolutionDir)/../Tools/Make/Tools/rebuild.bat $(SolutionDir)/../.. $(ProjectDir) $(ProjectName) PS3-debug $(Configuration)</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(SolutionDir)/../Tools/Make/Tools/clean.bat $(SolutionDir)/../.. $(ProjectDir) $(ProjectName) PS3-debug $(Configuration)</NMakeCleanCommandLine>
+    <NMakeOutput />
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DebugPS3|x64'">
+    <OutDir>$(SolutionDir)$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+    <NMakeBuildCommandLine>$(SolutionDir)/../../BinPS3/makewrapper.exe -j3 -s -k --no-print-directory alldebug -f Makefile</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(SolutionDir)/../../BinPS3/makewrapper.exe -j3 -s -k --no-print-directory allcleandebug -f Makefile </NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(SolutionDir)/../../BinPS3/makewrapper.exe --no-print-directory cleandebug -f Makefile</NMakeCleanCommandLine>
+    <NMakeOutput />
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Profile|Win32'">
+    <OutDir>$(SolutionDir)..\Bin32\</OutDir>
+    <IntDir>$(SolutionDir)..\BinTemp\$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Profile|x64'">
+    <OutDir>$(SolutionDir)..\Bin64\</OutDir>
+    <IntDir>$(SolutionDir)..\BinTemp\$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ProfilePS3|Win32'">
+    <OutDir>$(SolutionDir)$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+    <NMakeBuildCommandLine>$(SolutionDir)/../Tools/Make/Tools/build.bat $(SolutionDir)/../.. $(ProjectDir) $(ProjectName) PS3-profile $(Configuration)</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(SolutionDir)/../Tools/Make/Tools/rebuild.bat $(SolutionDir)/../.. $(ProjectDir) $(ProjectName) PS3-profile $(Configuration)</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(SolutionDir)/../Tools/Make/Tools/clean.bat $(SolutionDir)/../.. $(ProjectDir) $(ProjectName) PS3-profile $(Configuration)</NMakeCleanCommandLine>
+    <NMakeOutput />
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='ProfilePS3|x64'">
+    <OutDir>$(SolutionDir)$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(Platform)\$(Configuration)\</IntDir>
+    <NMakeBuildCommandLine>$(SolutionDir)/../../BinPS3/makewrapper.exe -j3 -s -k --no-print-directory allrelease -f Makefile</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(SolutionDir)/../../BinPS3/makewrapper.exe -j3 -s -k --no-print-directory allcleanrelease -f Makefile </NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(SolutionDir)/../../BinPS3/makewrapper.exe --no-print-directory cleanrelease -f Makefile</NMakeCleanCommandLine>
+    <NMakeOutput />
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>$(SolutionDir)..\Bin32\</OutDir>
+    <IntDir>$(SolutionDir)..\BinTemp\$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(SolutionDir)..\Bin64\</OutDir>
+    <IntDir>$(SolutionDir)..\BinTemp\$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>.\;..\..\CryEngine\CryCommon;..\..\CryEngine\CryAction;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>GAMEDLL_EXPORTS;USE_CRY_ASSERT;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <ForceConformanceInForLoopScope>true</ForceConformanceInForLoopScope>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>StdAfx.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <OutputFile>$(OutDir)CryGameCrysis2.dll</OutputFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(OutDir)CryGameCrysis2.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <LargeAddressAware>true</LargeAddressAware>
+      <RandomizedBaseAddress>false</RandomizedBaseAddress>
+      <DataExecutionPrevention />
+      <ImportLibrary>$(OutDir)GameDll.lib</ImportLibrary>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <PostBuildEvent>
+      <Command />
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <TargetEnvironment>X64</TargetEnvironment>
+    </Midl>
+    <ClCompile>
+      <AdditionalOptions>/Zm200 %(AdditionalOptions)</AdditionalOptions>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>.\;..\..\CryEngine\CryCommon;..\..\CryEngine\CryAction;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>GAMEDLL_EXPORTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <BufferSecurityCheck>true</BufferSecurityCheck>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <ForceConformanceInForLoopScope>true</ForceConformanceInForLoopScope>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>StdAfx.h</PrecompiledHeaderFile>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <TreatWarningAsError>false</TreatWarningAsError>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <OutputFile>$(OutDir)CryGameCrysis2.dll</OutputFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(OutDir)CryGameCrysis2.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <RandomizedBaseAddress>false</RandomizedBaseAddress>
+      <DataExecutionPrevention />
+      <ImportLibrary>$(OutDir)GameDll.lib</ImportLibrary>
+      <TargetMachine>MachineX64</TargetMachine>
+    </Link>
+    <PostBuildEvent>
+      <Command />
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Profile|Win32'">
+    <ClCompile>
+      <Optimization>Full</Optimization>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <AdditionalIncludeDirectories>.\;..\..\CryEngine\CryCommon;..\..\CryEngine\CryAction;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>GAMEDLL_EXPORTS;PROFILE;_PROFILE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <StringPooling>true</StringPooling>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <EnableEnhancedInstructionSet>StreamingSIMDExtensions</EnableEnhancedInstructionSet>
+      <FloatingPointModel>Precise</FloatingPointModel>
+      <DisableLanguageExtensions>false</DisableLanguageExtensions>
+      <ForceConformanceInForLoopScope>true</ForceConformanceInForLoopScope>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>StdAfx.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <OutputFile>$(OutDir)CryGameCrysis2.dll</OutputFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(OutDir)CryGameCrysis2.pdb</ProgramDatabaseFile>
+      <LargeAddressAware>true</LargeAddressAware>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <BaseAddress>0x39000000</BaseAddress>
+      <RandomizedBaseAddress>false</RandomizedBaseAddress>
+      <DataExecutionPrevention />
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <PostBuildEvent>
+      <Command />
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Profile|x64'">
+    <Midl>
+      <TargetEnvironment>X64</TargetEnvironment>
+    </Midl>
+    <ClCompile>
+      <AdditionalOptions>/Zm200 %(AdditionalOptions)</AdditionalOptions>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <OmitFramePointers>true</OmitFramePointers>
+      <AdditionalIncludeDirectories>.\;..\..\CryEngine\CryCommon;..\..\CryEngine\CryAction;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>GAMEDLL_EXPORTS;PROFILE;_PROFILE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <FunctionLevelLinking>false</FunctionLevelLinking>
+      <EnableEnhancedInstructionSet>NotSet</EnableEnhancedInstructionSet>
+      <ForceConformanceInForLoopScope>true</ForceConformanceInForLoopScope>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>StdAfx.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <OutputFile>$(OutDir)CryGameCrysis2.dll</OutputFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(OutDir)CryGameCrysis2.pdb</ProgramDatabaseFile>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <BaseAddress>0x39000000</BaseAddress>
+      <RandomizedBaseAddress>false</RandomizedBaseAddress>
+      <DataExecutionPrevention />
+      <TargetMachine>MachineX64</TargetMachine>
+    </Link>
+    <PostBuildEvent>
+      <Command />
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <Optimization>Full</Optimization>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <FavorSizeOrSpeed>Size</FavorSizeOrSpeed>
+      <OmitFramePointers>true</OmitFramePointers>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <AdditionalIncludeDirectories>.\;..\..\CryEngine\CryCommon;..\..\CryEngine\CryAction;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>GAMEDLL_EXPORTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <StringPooling>true</StringPooling>
+      <ExceptionHandling />
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <FunctionLevelLinking>false</FunctionLevelLinking>
+      <FloatingPointModel>Precise</FloatingPointModel>
+      <DisableLanguageExtensions>false</DisableLanguageExtensions>
+      <ForceConformanceInForLoopScope>true</ForceConformanceInForLoopScope>
+      <RuntimeTypeInfo>false</RuntimeTypeInfo>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>StdAfx.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <OutputFile>$(OutDir)CryGameCrysis2.dll</OutputFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(OutDir)CryGameCrysis2.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <LargeAddressAware>true</LargeAddressAware>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <RandomizedBaseAddress>false</RandomizedBaseAddress>
+      <DataExecutionPrevention />
+      <ImportLibrary>$(OutDir)GameDll.lib</ImportLibrary>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <TargetEnvironment>X64</TargetEnvironment>
+    </Midl>
+    <ClCompile>
+      <AdditionalOptions>/Zm200 %(AdditionalOptions)</AdditionalOptions>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <OmitFramePointers>true</OmitFramePointers>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <AdditionalIncludeDirectories>.\;..\..\CryEngine\CryCommon;..\..\CryEngine\CryAction;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>GAMEDLL_EXPORTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <StringPooling>true</StringPooling>
+      <ExceptionHandling />
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <BufferSecurityCheck>false</BufferSecurityCheck>
+      <FunctionLevelLinking>false</FunctionLevelLinking>
+      <EnableEnhancedInstructionSet>StreamingSIMDExtensions</EnableEnhancedInstructionSet>
+      <FloatingPointModel>Precise</FloatingPointModel>
+      <ForceConformanceInForLoopScope>true</ForceConformanceInForLoopScope>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>StdAfx.h</PrecompiledHeaderFile>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+    </ClCompile>
+    <Link>
+      <OutputFile>$(OutDir)CryGameCrysis2.dll</OutputFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(OutDir)CryGameCrysis2.pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <RandomizedBaseAddress>false</RandomizedBaseAddress>
+      <DataExecutionPrevention />
+      <ImportLibrary>$(OutDir)GameDll.lib</ImportLibrary>
+      <TargetMachine>MachineX64</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Accessory.cpp" />
+    <ClCompile Include="Actor.cpp" />
+    <ClCompile Include="ActorDamageEffectController.cpp" />
+    <ClCompile Include="ActorHitReactController.cpp" />
+    <ClCompile Include="ActorParametersRegistry.cpp" />
+    <ClCompile Include="ActorRef.cpp" />
+    <ClCompile Include="ActorTelemetry.cpp" />
+    <ClCompile Include="AIDemoInput.cpp" />
+    <ClCompile Include="AIGrenade.cpp" />
+    <ClCompile Include="AI\AdvantagePointOccupancyControl.cpp" />
+    <ClCompile Include="AI\AIAggression.cpp" />
+    <ClCompile Include="AI\AIBattleFront.cpp" />
+    <ClCompile Include="AI\AIPressure.cpp" />
+    <ClCompile Include="AI\DeadBody.cpp" />
+    <ClCompile Include="AI\DeathManager.cpp" />
+    <ClCompile Include="AI\GameAISystem.cpp" />
+    <ClCompile Include="AI\ScriptBind_GameAI.cpp" />
+    <ClCompile Include="AI\SearchModule.cpp" />
+    <ClCompile Include="AI\TacticalPointLanguageExtender.cpp" />
+    <ClCompile Include="Alien.cpp" />
+    <ClCompile Include="AmmoParams.cpp" />
+    <ClCompile Include="AmmoPickup.cpp" />
+    <ClCompile Include="ArmsAimingController.cpp" />
+    <ClCompile Include="Audio\Announcer.cpp" />
+    <ClCompile Include="Audio\AreaAnnouncer.cpp" />
+    <ClCompile Include="Audio\AudioSignalPlayer.cpp" />
+    <ClCompile Include="Audio\GameAudio.cpp" />
+    <ClCompile Include="Audio\Scriptbind_GameAudio.cpp" />
+    <ClCompile Include="AutoAimManager.cpp" />
+    <ClCompile Include="AutoEnum.cpp" />
+    <ClCompile Include="Automatic.cpp" />
+    <ClCompile Include="AutomaticShotgun.cpp" />
+    <ClCompile Include="BasicActorParameters.cpp" />
+    <ClCompile Include="BasicEventListener.cpp" />
+    <ClCompile Include="Battlechatter.cpp" />
+    <ClCompile Include="Binocular.cpp" />
+    <ClCompile Include="BlendedEffect.cpp" />
+    <ClCompile Include="BlendNode.cpp" />
+    <ClCompile Include="BodyDamage.cpp" />
+    <ClCompile Include="Boids\BoidsProxy.cpp" />
+    <ClCompile Include="Boids\BugsFlock.cpp" />
+    <ClCompile Include="Boids\ChickenBoids.cpp" />
+    <ClCompile Include="Boids\Flock.cpp" />
+    <ClCompile Include="Boids\FrogBoids.cpp" />
+    <ClCompile Include="Boids\ScriptBind_Boids.cpp" />
+    <ClCompile Include="BTBBomb.cpp" />
+    <ClCompile Include="Bullet.cpp" />
+    <ClCompile Include="Burst.cpp" />
+    <ClCompile Include="C4.cpp" />
+    <ClCompile Include="C4Projectile.cpp" />
+    <ClCompile Include="CameraModes.cpp" />
+    <ClCompile Include="Chaff.cpp" />
+    <ClCompile Include="Charge.cpp" />
+    <ClCompile Include="CheckpointGame.cpp" />
+    <ClCompile Include="ClientGameTokenSynch.cpp" />
+    <ClCompile Include="ClientSynchedStorage.cpp" />
+    <ClCompile Include="CloakAwarenessPerk.cpp" />
+    <ClCompile Include="CompatibilityAlienMovementController.cpp" />
+    <ClCompile Include="CoverAndLean.cpp" />
+    <ClCompile Include="CoverAndLeanDraw.cpp" />
+    <ClCompile Include="CoverAndLeanMath.cpp" />
+    <ClCompile Include="CriticalEMPPerk.cpp" />
+    <ClCompile Include="DebugGun.cpp" />
+    <ClCompile Include="Detonate.cpp" />
+    <ClCompile Include="Dogtag.cpp" />
+    <ClCompile Include="DualCharacterProxy.cpp" />
+    <ClCompile Include="DummyPlayer.cpp" />
+    <ClCompile Include="EagleVisionPerk.cpp" />
+    <ClCompile Include="EditorGame.cpp" />
+    <ClCompile Include="Editor\GameRealtimeRemoteUpdate.cpp" />
+    <ClCompile Include="Effects\GameEffectsSystem.cpp" />
+    <ClCompile Include="Effects\GameEffects\CCTVGameEffect.cpp" />
+    <ClCompile Include="Effects\GameEffects\DeflectionGameEffect.cpp" />
+    <ClCompile Include="Effects\GameEffects\ExplosionGameEffect.cpp" />
+    <ClCompile Include="Effects\GameEffects\GameEffect.cpp" />
+    <ClCompile Include="Effects\GameEffects\HitRecoilGameEffect.cpp" />
+    <ClCompile Include="Effects\HUDEventListeners\CCTVHudEventListener.cpp" />
+    <ClCompile Include="Effects\RenderElements\CREScreenFilter.cpp" />
+    <ClCompile Include="Effects\RenderNodes\ScreenFilterRenderNode.cpp" />
+    <ClCompile Include="Effects\Tools\CVarActivationSystem.cpp" />
+    <ClCompile Include="Effects\Tools\PostEffectActivationSystem.cpp" />
+    <ClCompile Include="EMPField.cpp" />
+    <ClCompile Include="EMPStrike.cpp" />
+    <ClCompile Include="EMPStrikePerk.cpp" />
+    <ClCompile Include="Environment\AlienDropPod.cpp" />
+    <ClCompile Include="Environment\AlienMine.cpp" />
+    <ClCompile Include="Environment\BattleDust.cpp" />
+    <ClCompile Include="Environment\FlowAlienDropPodNodes.cpp" />
+    <ClCompile Include="Environment\FlowTornado.cpp" />
+    <ClCompile Include="Environment\InteractiveObject.cpp" />
+    <ClCompile Include="Environment\InteractiveObjectRegistry.cpp" />
+    <ClCompile Include="Environment\LedgeManager.cpp" />
+    <ClCompile Include="Environment\ScriptBind_InteractiveObject.cpp" />
+    <ClCompile Include="Environment\Shake.cpp" />
+    <ClCompile Include="Environment\Tornado.cpp" />
+    <ClCompile Include="EquipmentLoadout.cpp" />
+    <ClCompile Include="EquipmentSystemInterface.cpp" />
+    <ClCompile Include="FatalityBonus.cpp" />
+    <ClCompile Include="FlashAnimation.cpp" />
+    <ClCompile Include="Flashlight.cpp" />
+    <ClCompile Include="Flash\Flash.cpp" />
+    <ClCompile Include="FlowItemAnimation.cpp" />
+    <ClCompile Include="FlowVehicleNodes.cpp" />
+    <ClCompile Include="FM_Hologram.cpp" />
+    <ClCompile Include="FM_TunnellingGrenade.cpp" />
+    <ClCompile Include="FrontEnd\FlashFrontEnd.cpp" />
+    <ClCompile Include="FrontEnd\FrontEnd.cpp" />
+    <ClCompile Include="FrontEnd\FrontEndAudio.cpp" />
+    <ClCompile Include="FrontEnd\FrontEndElement.cpp" />
+    <ClCompile Include="FrontEnd\FrontEndParser.cpp" />
+    <ClCompile Include="FrontEnd\FrontEndScreen.cpp" />
+    <ClCompile Include="FrontEnd\ILoadingMessageProvider.cpp" />
+    <ClCompile Include="FrontEnd\MenuData.cpp" />
+    <ClCompile Include="FrontEnd\Multiplayer\MPMenuHub.cpp" />
+    <ClCompile Include="FrontEnd\Multiplayer\UILeaderboards.cpp" />
+    <ClCompile Include="FrontEnd\Multiplayer\UIServerList.cpp" />
+    <ClCompile Include="FrontEnd\Option.cpp" />
+    <ClCompile Include="FrontEnd\ProfileOptions.cpp" />
+    <ClCompile Include="FrontEnd\WarningsManager.cpp" />
+    <ClCompile Include="Game.cpp" />
+    <ClCompile Include="GameActions.cpp" />
+    <ClCompile Include="GameAIInstanceBase.cpp" />
+    <ClCompile Include="GameCodeCoverage\GameCodeCoverageGUI.cpp" />
+    <ClCompile Include="GameCodeCoverage\GameCodeCoverageManager.cpp" />
+    <ClCompile Include="GameCodeCoverage\GameCodeCoverageTracker.cpp" />
+    <ClCompile Include="GameCodeCoverage\IGameCodeCoverageListener.cpp" />
+    <ClCompile Include="GameCVars.cpp" />
+    <ClCompile Include="GameDll.cpp" />
+    <ClCompile Include="GameFactory.cpp" />
+    <ClCompile Include="GameForceFeedback.cpp" />
+    <ClCompile Include="GameMechanismManager\GameMechanismBase.cpp" />
+    <ClCompile Include="GameMechanismManager\GameMechanismManager.cpp" />
+    <ClCompile Include="GameParameters.cpp" />
+    <ClCompile Include="GameRules.cpp" />
+    <ClCompile Include="GameRulesClientServer.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesAssistScoring.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesCaptureObjective.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesCarryObjective.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesCombiCaptureObjective.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesHoldObjectiveBase.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesKillObjective.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesKingOfTheHillObjective.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesLuaEntityObjective.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesLuaListener.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesLuaObjectives.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesModulesManager.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesMPActorAction.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesMPDamageHandling.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesMPHQFrontlineSpawning.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesMPSimpleSpawning.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesMPSpawning.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesMPSpawningWithLives.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesMPSpectator.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesObjectiveHelper_Carry.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesObjectiveHelper_Icon.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesObjectiveHelper_NeutralSpawn.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesObjectiveHelper_Spawn.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesObjectiveVictoryConditionsTeam.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesProgressiveObjectives.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesSimpleEntityBasedObjective.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesSpawningBase.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesStandardPlayerStats.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesStandardRounds.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesStandardScoring.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesStandardSetup.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesStandardState.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesStandardTwoTeams.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesStandardVictoryConditionsPlayer.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesStandardVictoryConditionsTeam.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesStatsRecording.cpp" />
+    <ClCompile Include="GameRulesModules\GameRulesSurvivorOneVictoryConditions.cpp" />
+    <ClCompile Include="GameStartup.cpp" />
+    <ClCompile Include="GameStateRecorder.cpp" />
+    <ClCompile Include="GodMode.cpp" />
+    <ClCompile Include="GrabHandler.cpp" />
+    <ClCompile Include="Graphics\2DRenderUtils.cpp" />
+    <ClCompile Include="Graphics\ColorGradientManager.cpp" />
+    <ClCompile Include="Grenade.cpp" />
+    <ClCompile Include="GunTurret.cpp" />
+    <ClCompile Include="GunTurret_AimWhereControllingPlayerIsAiming.cpp" />
+    <ClCompile Include="HandGrenades.cpp" />
+    <ClCompile Include="Harvester.cpp" />
+    <ClCompile Include="HitDeathReactions.cpp" />
+    <ClCompile Include="HitDeathReactionsSystem.cpp" />
+    <ClCompile Include="HMG.cpp" />
+    <ClCompile Include="HomingMissile.cpp" />
+    <ClCompile Include="HUD\ColourFromXML.cpp" />
+    <ClCompile Include="HUD\ContextualInfo.cpp" />
+    <ClCompile Include="HUD\GameFlashAnimation.cpp" />
+    <ClCompile Include="HUD\GameFlashLogic.cpp" />
+    <ClCompile Include="HUD\HUD.cpp" />
+    <ClCompile Include="HUD\HUDAsset.cpp" />
+    <ClCompile Include="HUD\HUDControllerInputIcons.cpp" />
+    <ClCompile Include="HUD\HUDCVars.cpp" />
+    <ClCompile Include="HUD\HUDEventDispatcher.cpp" />
+    <ClCompile Include="HUD\HUDEventTranslator.cpp" />
+    <ClCompile Include="HUD\HUDMissionObjectiveSystem.cpp" />
+    <ClCompile Include="HUD\HUDObject.cpp" />
+    <ClCompile Include="HUD\HUDObjectFactory.cpp" />
+    <ClCompile Include="HUD\HUDObjectManager.cpp" />
+    <ClCompile Include="HUD\HUDOnScreenMessageDef.cpp" />
+    <ClCompile Include="HUD\HUDSilhouettes.cpp" />
+    <ClCompile Include="HUD\HUDState.cpp" />
+    <ClCompile Include="HUD\HUDStateManager.cpp" />
+    <ClCompile Include="HUD\HUDTester.cpp" />
+    <ClCompile Include="HUD\HUD_AIUpdater.cpp" />
+    <ClCompile Include="HUD\HUD_Ammo.cpp" />
+    <ClCompile Include="HUD\HUD_AONScoreElement.cpp" />
+    <ClCompile Include="HUD\HUD_ASScoreElement.cpp" />
+    <ClCompile Include="HUD\HUD_CDScoreElement.cpp" />
+    <ClCompile Include="HUD\HUD_Crosshair.cpp" />
+    <ClCompile Include="HUD\HUD_CTFScoreElement.cpp" />
+    <ClCompile Include="HUD\HUD_Debug.cpp" />
+    <ClCompile Include="HUD\HUD_Detector.cpp" />
+    <ClCompile Include="HUD\HUD_EnergyAndSuitMode.cpp" />
+    <ClCompile Include="HUD\HUD_IAScoreElement.cpp" />
+    <ClCompile Include="HUD\HUD_Impl.cpp" />
+    <ClCompile Include="HUD\HUD_InformationField.cpp" />
+    <ClCompile Include="HUD\HUD_Interactive.cpp" />
+    <ClCompile Include="HUD\HUD_InteractWithObject.cpp" />
+    <ClCompile Include="HUD\HUD_InterestPoints.cpp" />
+    <ClCompile Include="HUD\HUD_Logic.cpp" />
+    <ClCompile Include="HUD\HUD_LookAtUpdater.cpp" />
+    <ClCompile Include="HUD\HUD_Message.cpp" />
+    <ClCompile Include="HUD\HUD_MessageQueue.cpp" />
+    <ClCompile Include="HUD\HUD_MPSelectMenu.cpp" />
+    <ClCompile Include="HUD\HUD_NavPath.cpp" />
+    <ClCompile Include="HUD\HUD_ObjectiveDisplay.cpp" />
+    <ClCompile Include="HUD\HUD_PSLScoreElement.cpp" />
+    <ClCompile Include="HUD\HUD_Radar.cpp" />
+    <ClCompile Include="HUD\HUD_RadarIcon.cpp" />
+    <ClCompile Include="HUD\HUD_ReviveCycle.cpp" />
+    <ClCompile Include="HUD\HUD_SaveLoadDisplay.cpp" />
+    <ClCompile Include="HUD\HUD_ScannedEnemiesUpdater.cpp" />
+    <ClCompile Include="HUD\HUD_Scoreboard.cpp" />
+    <ClCompile Include="HUD\HUD_Stance.cpp" />
+    <ClCompile Include="HUD\HUD_SuitMenu.cpp" />
+    <ClCompile Include="HUD\HUD_TacticalInfo.cpp" />
+    <ClCompile Include="HUD\HUD_TIAScoreElement.cpp" />
+    <ClCompile Include="HUD\HUD_UnifiedAsset.cpp" />
+    <ClCompile Include="HUD\HUD_Vehicles.cpp" />
+    <ClCompile Include="HUD\HUD_Video.cpp" />
+    <ClCompile Include="HUD\HUD_Visor.cpp" />
+    <ClCompile Include="HUD\HUD_WeaponSelect.cpp" />
+    <ClCompile Include="HUD\LocalizedStringManager.cpp" />
+    <ClCompile Include="HUD\Objects\HUD_DogTagCollectedPopup.cpp" />
+    <ClCompile Include="HUD\Objects\HUD_LeavingBattle.cpp" />
+    <ClCompile Include="HUD\Objects\HUD_ProgressNotify.cpp" />
+    <ClCompile Include="HUD\Objects\HUD_ScoreNotify.cpp" />
+    <ClCompile Include="HUD\Objects\HUD_Tagnames.cpp" />
+    <ClCompile Include="HUD\ScreenLayoutManager.cpp" />
+    <ClCompile Include="HUD\ScreenLayoutUtils.cpp" />
+    <ClCompile Include="HUD\ScriptBind_HUD.cpp" />
+    <ClCompile Include="HUD\UIElementManager.cpp" />
+    <ClCompile Include="HUD\UI\UIBattleLog.cpp" />
+    <ClCompile Include="HUD\UI\UIButtonPromptRegion.cpp" />
+    <ClCompile Include="HUD\UI\UICoverEntireScreen.cpp" />
+    <ClCompile Include="HUD\UI\UIDeathCam.cpp" />
+    <ClCompile Include="HUD\UI\UIElement.cpp" />
+    <ClCompile Include="HUD\UI\UIElementFactory.cpp" />
+    <ClCompile Include="HUD\UI\UIHitIndicators.cpp" />
+    <ClCompile Include="HUD\UI\UIImageElement.cpp" />
+    <ClCompile Include="HUD\UI\UIMinimapTextureElement.cpp" />
+    <ClCompile Include="HUD\UI\UINewDamageIndicator.cpp" />
+    <ClCompile Include="HUD\UI\UIObjectives.cpp" />
+    <ClCompile Include="HUD\UI\UIPerkIconSet.cpp" />
+    <ClCompile Include="HUD\UI\UIPrematch.cpp" />
+    <ClCompile Include="HUD\UI\UIScorePopup.cpp" />
+    <ClCompile Include="HUD\UI\UISimpleBar.cpp" />
+    <ClCompile Include="HUD\UI\UISpectatorCam.cpp" />
+    <ClCompile Include="HUD\UI\UISubElement.cpp" />
+    <ClCompile Include="HUD\UI\UITagNames.cpp" />
+    <ClCompile Include="HUD\UI\UITextElement.cpp" />
+    <ClCompile Include="Hunter.cpp" />
+    <ClCompile Include="IKTorsoAim_Helper.cpp" />
+    <ClCompile Include="ImpulseBeam.cpp" />
+    <ClCompile Include="ImpulseBeamProjectile.cpp" />
+    <ClCompile Include="InteractiveActionController.cpp" />
+    <ClCompile Include="IPerk.cpp" />
+    <ClCompile Include="IronSight.cpp" />
+    <ClCompile Include="Item.cpp" />
+    <ClCompile Include="ItemAccessory.cpp" />
+    <ClCompile Include="ItemClientServer.cpp" />
+    <ClCompile Include="ItemDualWield.cpp" />
+    <ClCompile Include="ItemEffect.cpp" />
+    <ClCompile Include="ItemEvents.cpp" />
+    <ClCompile Include="ItemParams.cpp" />
+    <ClCompile Include="ItemResource.cpp" />
+    <ClCompile Include="ItemScheduler.cpp" />
+    <ClCompile Include="ItemSharedParams.cpp" />
+    <ClCompile Include="ItemView.cpp" />
+    <ClCompile Include="Javelin.cpp" />
+    <ClCompile Include="JavelinMissile.cpp" />
+    <ClCompile Include="JAW.cpp" />
+    <ClCompile Include="KVoltBullet.cpp" />
+    <ClCompile Include="LaptopUtil.cpp" />
+    <ClCompile Include="Laser.cpp" />
+    <ClCompile Include="LCD\EZ_LCD.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="LCD\EZ_LCD_Page.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="LCD\LCDAnimatedBitmap.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="LCD\LCDBase.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="LCD\LCDBitmap.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="LCD\LCDCollection.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="LCD\LCDGfx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="LCD\LCDIcon.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="LCD\LCDManager.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="LCD\LCDOutput.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="LCD\LCDProgressBar.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="LCD\LCDScrollingText.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="LCD\LCDStreamingText.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="LCD\LCDText.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|x64'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Use</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="LCD\LCDWrapper.cpp" />
+    <ClCompile Include="LookAim_Helper.cpp" />
+    <ClCompile Include="LTAG.cpp" />
+    <ClCompile Include="LTAGGrenade.cpp" />
+    <ClCompile Include="LTagSingle.cpp" />
+    <ClCompile Include="Melee.cpp" />
+    <ClCompile Include="MeleeCollisionHelper.cpp" />
+    <ClCompile Include="Menus\CreateGame.cpp" />
+    <ClCompile Include="Menus\FlashMenuButtonHandler.cpp" />
+    <ClCompile Include="Menus\FlashMenuObject.cpp" />
+    <ClCompile Include="Menus\FlashMenuObjectOptions.cpp" />
+    <ClCompile Include="Menus\FlashMenuObjectProfiles.cpp" />
+    <ClCompile Include="Menus\FlashMenuObjectSingleplayer.cpp" />
+    <ClCompile Include="Menus\FlashMenuScreen.cpp" />
+    <ClCompile Include="Menus\GameNetworkProfile.cpp" />
+    <ClCompile Include="Menus\MPHub.cpp" />
+    <ClCompile Include="Menus\MPLobbyUI.cpp" />
+    <ClCompile Include="Menus\MultiplayerMenu.cpp" />
+    <ClCompile Include="Menus\OptionsManager.cpp" />
+    <ClCompile Include="Menus\QuickGame.cpp" />
+    <ClCompile Include="MikeBullet.cpp" />
+    <ClCompile Include="MindControl.cpp" />
+    <ClCompile Include="MindControlConsole.cpp" />
+    <ClCompile Include="MindControlInput.cpp" />
+    <ClCompile Include="MissileCountermeasuresPerk.cpp" />
+    <ClCompile Include="MountedGunController.cpp" />
+    <ClCompile Include="NanoModeArmor.cpp" />
+    <ClCompile Include="NanoModePower.cpp" />
+    <ClCompile Include="NanoModeStealth.cpp" />
+    <ClCompile Include="NanoModeTactical.cpp" />
+    <ClCompile Include="NanoSuitDefs.cpp" />
+    <ClCompile Include="NanoSuitEnergy.cpp" />
+    <ClCompile Include="NanoSuitParams.cpp" />
+    <ClCompile Include="NanoSuit_v2.cpp" />
+    <ClCompile Include="NetInputChainDebug.cpp" />
+    <ClCompile Include="NetPlayerInput.cpp" />
+    <ClCompile Include="Network\Lobby\CryLobbySessionHandler.cpp" />
+    <ClCompile Include="Network\Lobby\GameBrowser.cpp" />
+    <ClCompile Include="Network\Lobby\GameLobby.cpp" />
+    <ClCompile Include="Nodes\AINodes.cpp" />
+    <ClCompile Include="Nodes\ColorGradientNode.cpp" />
+    <ClCompile Include="Nodes\FlowActorNodes.cpp" />
+    <ClCompile Include="Nodes\FlowActorSensor.cpp" />
+    <ClCompile Include="Nodes\FlowConvoyNode.cpp" />
+    <ClCompile Include="Nodes\FlowCoopNodes.cpp" />
+    <ClCompile Include="Nodes\FlowHitInfoNode.cpp" />
+    <ClCompile Include="Nodes\FlowNanoSuitNodes.cpp" />
+    <ClCompile Include="Nodes\FlowNodesInput.cpp" />
+    <ClCompile Include="Nodes\FlowPlayerStagingNode.cpp" />
+    <ClCompile Include="Nodes\FlowPostFXNodes.cpp" />
+    <ClCompile Include="Nodes\G2FlowEntityElectricConnector.cpp" />
+    <ClCompile Include="Nodes\G2FlowEntityVelocity.cpp" />
+    <ClCompile Include="Nodes\G2FlowYesNoGestureNode.cpp" />
+    <ClCompile Include="Nodes\HUDNodes.cpp" />
+    <ClCompile Include="Nodes\MPNodes.cpp" />
+    <ClCompile Include="Nodes\WeaponNodes.cpp" />
+    <ClCompile Include="Observer.cpp" />
+    <ClCompile Include="OrganicMotion\OrganicMotionClient.cpp" />
+    <ClCompile Include="Perk.cpp" />
+    <ClCompile Include="PerkCommands.cpp" />
+    <ClCompile Include="PerkDbgDisplay.cpp" />
+    <ClCompile Include="PerkIconData.cpp" />
+    <ClCompile Include="PerkSonarVision.cpp" />
+    <ClCompile Include="PerkUnitTests.cpp" />
+    <ClCompile Include="PersistantStats.cpp" />
+    <ClCompile Include="PhantomPerk.cpp" />
+    <ClCompile Include="PickAndThrowWeapon.cpp" />
+    <ClCompile Include="Pinger.cpp" />
+    <ClCompile Include="PingerDetectorBurst.cpp" />
+    <ClCompile Include="PingerMovementController.cpp" />
+    <ClCompile Include="Pinger_Mechanics.cpp" />
+    <ClCompile Include="Pinger_Movement.cpp" />
+    <ClCompile Include="Plant.cpp" />
+    <ClCompile Include="Player.cpp" />
+    <ClCompile Include="PlayerCamera.cpp" />
+    <ClCompile Include="PlayerHologram.cpp" />
+    <ClCompile Include="PlayerInput.cpp" />
+    <ClCompile Include="PlayerModifiableValues.cpp" />
+    <ClCompile Include="PlayerMovement.cpp" />
+    <ClCompile Include="PlayerMovementController.cpp" />
+    <ClCompile Include="PlayerNavPath.cpp" />
+    <ClCompile Include="PlayerNavPathAgent.cpp" />
+    <ClCompile Include="PlayerNavPathGraph.cpp" />
+    <ClCompile Include="PlayerNavPathPoint.cpp" />
+    <ClCompile Include="PlayerNavPathTagPointCloud.cpp" />
+    <ClCompile Include="PlayerPerkParticleInfo.cpp" />
+    <ClCompile Include="PlayerPlugin.cpp" />
+    <ClCompile Include="PlayerPlugin_CurrentlyTargetting.cpp" />
+    <ClCompile Include="PlayerPlugin_Interaction.cpp" />
+    <ClCompile Include="PlayerPlugin_Perk_AutoTarget.cpp" />
+    <ClCompile Include="PlayerPlugin_Perk_ModifyDamageBasedOnAngle.cpp" />
+    <ClCompile Include="PlayerPlugin_Perk_ModifyValues.cpp" />
+    <ClCompile Include="PlayerPlugin_Perk_SniperCountermeasures.cpp" />
+    <ClCompile Include="PlayerPlugin_Perk_TeamPerkWithTimeout.cpp" />
+    <ClCompile Include="PlayerPlugin_ScoreRewards.cpp" />
+    <ClCompile Include="PlayerProgression.cpp" />
+    <ClCompile Include="PlayerRotation.cpp" />
+    <ClCompile Include="PlayerVisTable.cpp" />
+    <ClCompile Include="Projectile.cpp" />
+    <ClCompile Include="ProximityPerk.cpp" />
+    <ClCompile Include="Radio.cpp" />
+    <ClCompile Include="Rapid.cpp" />
+    <ClCompile Include="Recoil.cpp" />
+    <ClCompile Include="RecordingBuffer.cpp" />
+    <ClCompile Include="RecordingSystem.cpp" />
+    <ClCompile Include="RecursiveDimensionalClustering.cpp" />
+    <ClCompile Include="ReferenceWeapon.cpp" />
+    <ClCompile Include="ResistantPerk.cpp" />
+    <ClCompile Include="Rock.cpp" />
+    <ClCompile Include="Rocket.cpp" />
+    <ClCompile Include="SatelliteStrike.cpp" />
+    <ClCompile Include="Scope.cpp" />
+    <ClCompile Include="Scout.cpp" />
+    <ClCompile Include="ScreenEffects.cpp" />
+    <ClCompile Include="ScreenEffects_Game.cpp" />
+    <ClCompile Include="ScriptBind_Actor.cpp" />
+    <ClCompile Include="ScriptBind_Game.cpp" />
+    <ClCompile Include="ScriptBind_GameRules.cpp" />
+    <ClCompile Include="ScriptBind_HitDeathReactions.cpp" />
+    <ClCompile Include="ScriptBind_Item.cpp" />
+    <ClCompile Include="ScriptBind_Weapon.cpp" />
+    <ClCompile Include="ScriptControlledPhysics.cpp" />
+    <ClCompile Include="ScriptUtils.cpp" />
+    <ClCompile Include="SelfDestructPerk.cpp" />
+    <ClCompile Include="ServerGameTokenSynch.cpp" />
+    <ClCompile Include="ServerSynchedStorage.cpp" />
+    <ClCompile Include="Shark.cpp" />
+    <ClCompile Include="SharkMovementController.cpp" />
+    <ClCompile Include="Shotgun.cpp" />
+    <ClCompile Include="SilentFeetPerk.cpp" />
+    <ClCompile Include="Single.cpp" />
+    <ClCompile Include="SkeletonAlignedParticleCreator.cpp" />
+    <ClCompile Include="SkillKill.cpp" />
+    <ClCompile Include="SniperSingle.cpp" />
+    <ClCompile Include="SPAnalyst.cpp" />
+    <ClCompile Include="Spotter.cpp" />
+    <ClCompile Include="SpotterMovementController.cpp" />
+    <ClCompile Include="Spotter_Movement.cpp" />
+    <ClCompile Include="SShootHelper.cpp" />
+    <ClCompile Include="StampPerk.cpp" />
+    <ClCompile Include="StatHelpers.cpp" />
+    <ClCompile Include="StatsAgent.cpp" />
+    <ClCompile Include="StatsRecordingMgr.cpp" />
+    <ClCompile Include="StdAfx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|Win32'">Create</PrecompiledHeader>
+      <ShowIncludes Condition="'$(Configuration)|$(Platform)'=='Profile|Win32'">false</ShowIncludes>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Profile|x64'">Create</PrecompiledHeader>
+      <DisableLanguageExtensions Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</DisableLanguageExtensions>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="StealthKill.cpp" />
+    <ClCompile Include="SuitDisruptionField.cpp" />
+    <ClCompile Include="SuitModeProgression.cpp" />
+    <ClCompile Include="SuitShapeDeformation.cpp" />
+    <ClCompile Include="SynchedStorage.cpp" />
+    <ClCompile Include="TacBullet.cpp" />
+    <ClCompile Include="TacticalManager.cpp" />
+    <ClCompile Include="TagBullet.cpp" />
+    <ClCompile Include="TeamPerks.cpp" />
+    <ClCompile Include="TelemetryCollector.cpp" />
+    <ClCompile Include="Testing\AutoTester.cpp" />
+    <ClCompile Include="Testing\FeatureTester.cpp" />
+    <ClCompile Include="ThreatDetectorPerk.cpp" />
+    <ClCompile Include="Throw.cpp" />
+    <ClCompile Include="ThrowableWeapon.cpp" />
+    <ClCompile Include="ThrowEx.cpp" />
+    <ClCompile Include="TracerManager.cpp" />
+    <ClCompile Include="TrackerPerk.cpp" />
+    <ClCompile Include="TransformationPinning.cpp" />
+    <ClCompile Include="Trooper.cpp" />
+    <ClCompile Include="TunnelingGrenade.cpp" />
+    <ClCompile Include="Utility\CryHash.cpp" />
+    <ClCompile Include="Utility\CryWatch.cpp" />
+    <ClCompile Include="Utility\DesignerWarning.cpp" />
+    <ClCompile Include="Utility\SingleAllocTextBlock.cpp" />
+    <ClCompile Include="Utility\StringUtils.cpp" />
+    <ClCompile Include="VehicleActionAutomaticDoor.cpp" />
+    <ClCompile Include="VehicleActionDeployRope.cpp" />
+    <ClCompile Include="VehicleActionEntityAttachment.cpp" />
+    <ClCompile Include="VehicleActionLandingGears.cpp" />
+    <ClCompile Include="VehicleClient.cpp" />
+    <ClCompile Include="VehicleDamageBehaviorBurn.cpp" />
+    <ClCompile Include="VehicleDamageBehaviorCameraShake.cpp" />
+    <ClCompile Include="VehicleDamageBehaviorCollisionEx.cpp" />
+    <ClCompile Include="VehicleDamageBehaviorExplosion.cpp" />
+    <ClCompile Include="VehicleDamageBehaviorTire.cpp" />
+    <ClCompile Include="VehicleHMG.cpp" />
+    <ClCompile Include="VehicleMovementAmphibious.cpp" />
+    <ClCompile Include="VehicleMovementArcadeWheeled.cpp" />
+    <ClCompile Include="VehicleMovementBase.cpp" />
+    <ClCompile Include="VehicleMovementHelicopter.cpp" />
+    <ClCompile Include="VehicleMovementHovercraft.cpp" />
+    <ClCompile Include="VehicleMovementStdBoat.cpp" />
+    <ClCompile Include="VehicleMovementStdWheeled.cpp" />
+    <ClCompile Include="VehicleMovementTank.cpp" />
+    <ClCompile Include="VehicleMovementTweaks.cpp" />
+    <ClCompile Include="VehicleMovementVTOL.cpp" />
+    <ClCompile Include="VehicleWeapon.cpp" />
+    <ClCompile Include="Vehicle\VehicleMovementDummy.cpp" />
+    <ClCompile Include="Vehicle\VehicleViewGameBase.cpp" />
+    <ClCompile Include="Vehicle\VehicleViewSteer.cpp" />
+    <ClCompile Include="VolatileSpike.cpp" />
+    <ClCompile Include="Voting.cpp" />
+    <ClCompile Include="Weapon.cpp" />
+    <ClCompile Include="WeaponAttachmentManager.cpp" />
+    <ClCompile Include="WeaponClientServer.cpp" />
+    <ClCompile Include="WeaponEvent.cpp" />
+    <ClCompile Include="WeaponFPAiming.cpp" />
+    <ClCompile Include="WeaponInput.cpp" />
+    <ClCompile Include="WeaponSharedParams.cpp" />
+    <ClCompile Include="WeaponSystem.cpp" />
+    <ClCompile Include="WeaponWithPickupTimer.cpp" />
+    <ClCompile Include="XMLStatsSerializer.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Accessory.h" />
+    <ClInclude Include="Actor.h" />
+    <ClInclude Include="ActorDamageEffectController.h" />
+    <ClInclude Include="ActorHitReactController.h" />
+    <ClInclude Include="ActorParametersRegistry.h" />
+    <ClInclude Include="ActorRef.h" />
+    <ClInclude Include="ActorTelemetry.h" />
+    <ClInclude Include="AIDemoInput.h" />
+    <ClInclude Include="AIGrenade.h" />
+    <ClInclude Include="AI\AdvantagePointOccupancyControl.h" />
+    <ClInclude Include="AI\Agent.h" />
+    <ClInclude Include="AI\AIAggression.h" />
+    <ClInclude Include="AI\AIBattleFront.h" />
+    <ClInclude Include="AI\AIPressure.h" />
+    <ClInclude Include="AI\DeadBody.h" />
+    <ClInclude Include="AI\DeathManager.h" />
+    <ClInclude Include="AI\GameAISystem.h" />
+    <ClInclude Include="AI\ScriptBind_GameAI.h" />
+    <ClInclude Include="AI\SearchModule.h" />
+    <ClInclude Include="AI\TacticalPointLanguageExtender.h" />
+    <CustomBuild Include="Alien.h" />
+    <ClInclude Include="AmmoParams.h" />
+    <ClInclude Include="AmmoPickup.h" />
+    <ClInclude Include="ArmsAimingController.h" />
+    <ClInclude Include="Audio\Announcer.h" />
+    <ClInclude Include="Audio\AreaAnnouncer.h" />
+    <ClInclude Include="Audio\AudioSignalPlayer.h" />
+    <ClInclude Include="Audio\GameAudio.h" />
+    <ClInclude Include="Audio\Scriptbind_GameAudio.h" />
+    <ClInclude Include="AutoAimManager.h" />
+    <ClInclude Include="AutoEnum.h" />
+    <ClInclude Include="Automatic.h" />
+    <ClInclude Include="AutomaticShotgun.h" />
+    <ClInclude Include="BasicActorParameters.h" />
+    <ClInclude Include="BasicEventListener.h" />
+    <ClInclude Include="Battlechatter.h" />
+    <ClInclude Include="Binocular.h" />
+    <ClInclude Include="BlendedEffect.h" />
+    <ClInclude Include="BlendNode.h" />
+    <ClInclude Include="BlendTypes.h" />
+    <ClInclude Include="BodyDamage.h" />
+    <ClInclude Include="Boids\BoidsProxy.h" />
+    <ClInclude Include="Boids\BugsFlock.h" />
+    <ClInclude Include="Boids\ChickenBoids.h" />
+    <ClInclude Include="Boids\Flock.h" />
+    <ClInclude Include="Boids\FrogBoids.h" />
+    <ClInclude Include="Boids\ScriptBind_Boids.h" />
+    <ClInclude Include="BTBBomb.h" />
+    <ClInclude Include="Bullet.h" />
+    <ClInclude Include="Burst.h" />
+    <ClInclude Include="C4.h" />
+    <ClInclude Include="C4Projectile.h" />
+    <ClInclude Include="CameraModes.h" />
+    <ClInclude Include="Chaff.h" />
+    <ClInclude Include="Charge.h" />
+    <ClInclude Include="CheckpointGame.h" />
+    <ClInclude Include="ClientGameTokenSynch.h" />
+    <ClInclude Include="ClientSynchedStorage.h" />
+    <ClInclude Include="CloakAwarenessPerk.h" />
+    <ClInclude Include="CompatibilityAlienMovementController.h" />
+    <ClInclude Include="CoverAndLean.h" />
+    <ClInclude Include="CoverAndLeanDraw.h" />
+    <ClInclude Include="CoverAndLeanMath.h" />
+    <ClInclude Include="CriticalEMPPerk.h" />
+    <ClInclude Include="CryMacros.h" />
+    <ClInclude Include="DebugGun.h" />
+    <ClInclude Include="Detonate.h" />
+    <ClInclude Include="Dogtag.h" />
+    <ClInclude Include="DualCharacterProxy.h" />
+    <ClInclude Include="DummyPlayer.h" />
+    <ClInclude Include="EagleVisionPerk.h" />
+    <ClInclude Include="EditorGame.h" />
+    <ClInclude Include="Editor\GameRealtimeRemoteUpdate.h" />
+    <ClInclude Include="Effects\GameEffectsSystem.h" />
+    <ClInclude Include="Effects\GameEffects\CCTVGameEffect.h" />
+    <ClInclude Include="Effects\GameEffects\DeflectionGameEffect.h" />
+    <ClInclude Include="Effects\GameEffects\ExplosionGameEffect.h" />
+    <ClInclude Include="Effects\GameEffects\GameEffect.h" />
+    <ClInclude Include="Effects\GameEffects\HitRecoilGameEffect.h" />
+    <ClInclude Include="Effects\HUDEventListeners\CCTVHudEventListener.h" />
+    <ClInclude Include="Effects\RenderElements\CREScreenFilter.h" />
+    <ClInclude Include="Effects\RenderNodes\ScreenFilterRenderNode.h" />
+    <ClInclude Include="Effects\Tools\CVarActivationSystem.h" />
+    <ClInclude Include="Effects\Tools\PostEffectActivationSystem.h" />
+    <ClInclude Include="EMPField.h" />
+    <ClInclude Include="EMPStrike.h" />
+    <ClInclude Include="EMPStrikePerk.h" />
+    <ClInclude Include="Environment\AlienDropPod.h" />
+    <ClInclude Include="Environment\AlienMine.h" />
+    <ClInclude Include="Environment\BattleDust.h" />
+    <ClInclude Include="Environment\FlowTornado.h" />
+    <ClInclude Include="Environment\InteractiveObject.h" />
+    <ClInclude Include="Environment\InteractiveObjectRegistry.h" />
+    <ClInclude Include="Environment\LedgeManager.h" />
+    <ClInclude Include="Environment\ScriptBind_InteractiveObject.h" />
+    <ClInclude Include="Environment\Shake.h" />
+    <ClInclude Include="Environment\Tornado.h" />
+    <ClInclude Include="EquipmentLoadout.h" />
+    <ClInclude Include="EquipmentSystemInterface.h" />
+    <ClInclude Include="FatalityBonus.h" />
+    <ClInclude Include="FireMode.h" />
+    <ClInclude Include="FireModeParams.h" />
+    <ClInclude Include="FlashAnimation.h" />
+    <ClInclude Include="Flashlight.h" />
+    <ClInclude Include="Flash\Flash.h" />
+    <ClInclude Include="FlowItemAnimation.h" />
+    <ClInclude Include="FM_Hologram.h" />
+    <ClInclude Include="FM_TunnellingGrenade.h" />
+    <ClInclude Include="FrontEnd\FlashFrontEnd.h" />
+    <ClInclude Include="FrontEnd\FrontEnd.h" />
+    <ClInclude Include="FrontEnd\FrontEndAudio.h" />
+    <ClInclude Include="FrontEnd\FrontEndElement.h" />
+    <ClInclude Include="FrontEnd\FrontEndParser.h" />
+    <ClInclude Include="FrontEnd\FrontEndScreen.h" />
+    <ClInclude Include="FrontEnd\ILoadingMessageProvider.h" />
+    <ClInclude Include="FrontEnd\MenuData.h" />
+    <ClInclude Include="FrontEnd\Multiplayer\MPMenuHub.h" />
+    <ClInclude Include="FrontEnd\Multiplayer\UILeaderboards.h" />
+    <ClInclude Include="FrontEnd\Multiplayer\UIServerList.h" />
+    <ClInclude Include="FrontEnd\Option.h" />
+    <ClInclude Include="FrontEnd\ProfileOptions.h" />
+    <ClInclude Include="FrontEnd\WarningsManager.h" />
+    <ClInclude Include="Game.h" />
+    <ClInclude Include="GameActions.h" />
+    <ClInclude Include="GameAIInstanceBase.h" />
+    <ClInclude Include="GameCodeCoverage\GameCodeCoverageEnabled.h" />
+    <ClInclude Include="GameCodeCoverage\GameCodeCoverageGUI.h" />
+    <ClInclude Include="GameCodeCoverage\GameCodeCoverageManager.h" />
+    <ClInclude Include="GameCodeCoverage\GameCodeCoverageTracker.h" />
+    <ClInclude Include="GameCodeCoverage\IGameCodeCoverageListener.h" />
+    <ClInclude Include="GameCVars.h" />
+    <ClInclude Include="GameFactory.h" />
+    <ClInclude Include="GameForceFeedback.h" />
+    <ClInclude Include="GameMechanismManager\GameMechanismBase.h" />
+    <ClInclude Include="GameMechanismManager\GameMechanismManager.h" />
+    <ClInclude Include="GameParameters.h" />
+    <ClInclude Include="GameRules.h" />
+    <ClInclude Include="GameRulesModules\GameRulesAssistScoring.h" />
+    <ClInclude Include="GameRulesModules\GameRulesCaptureObjective.h" />
+    <ClInclude Include="GameRulesModules\GameRulesCarryObjective.h" />
+    <ClInclude Include="GameRulesModules\GameRulesCombiCaptureObjective.h" />
+    <ClInclude Include="GameRulesModules\GameRulesHoldObjectiveBase.h" />
+    <ClInclude Include="GameRulesModules\GameRulesKillObjective.h" />
+    <ClInclude Include="GameRulesModules\GameRulesKingOfTheHillObjective.h" />
+    <ClInclude Include="GameRulesModules\GameRulesLuaEntityObjective.h" />
+    <ClInclude Include="GameRulesModules\GameRulesLuaListener.h" />
+    <ClInclude Include="GameRulesModules\GameRulesLuaObjectives.h" />
+    <ClInclude Include="GameRulesModules\GameRulesModulesManager.h" />
+    <ClInclude Include="GameRulesModules\GameRulesMPActorAction.h" />
+    <ClInclude Include="GameRulesModules\GameRulesMPDamageHandling.h" />
+    <ClInclude Include="GameRulesModules\GameRulesMPHQFrontlineSpawning.h" />
+    <ClInclude Include="GameRulesModules\GameRulesMPSimpleSpawning.h" />
+    <ClInclude Include="GameRulesModules\GameRulesMPSpawning.h" />
+    <ClInclude Include="GameRulesModules\GameRulesMPSpawningWithLives.h" />
+    <ClInclude Include="GameRulesModules\GameRulesMPSpectator.h" />
+    <ClInclude Include="GameRulesModules\GameRulesObjectiveHelper_Carry.h" />
+    <ClInclude Include="GameRulesModules\GameRulesObjectiveHelper_Icon.h" />
+    <ClInclude Include="GameRulesModules\GameRulesObjectiveHelper_NeutralSpawn.h" />
+    <ClInclude Include="GameRulesModules\GameRulesObjectiveHelper_Spawn.h" />
+    <ClInclude Include="GameRulesModules\GameRulesObjectiveVictoryConditionsTeam.h" />
+    <ClInclude Include="GameRulesModules\GameRulesProgressiveObjectives.h" />
+    <ClInclude Include="GameRulesModules\GameRulesSimpleEntityBasedObjective.h" />
+    <ClInclude Include="GameRulesModules\GameRulesSpawningBase.h" />
+    <ClInclude Include="GameRulesModules\GameRulesStandardPlayerStats.h" />
+    <ClInclude Include="GameRulesModules\GameRulesStandardRounds.h" />
+    <ClInclude Include="GameRulesModules\GameRulesStandardScoring.h" />
+    <ClInclude Include="GameRulesModules\GameRulesStandardSetup.h" />
+    <ClInclude Include="GameRulesModules\GameRulesStandardState.h" />
+    <ClInclude Include="GameRulesModules\GameRulesStandardTwoTeams.h" />
+    <ClInclude Include="GameRulesModules\GameRulesStandardVictoryConditionsPlayer.h" />
+    <ClInclude Include="GameRulesModules\GameRulesStandardVictoryConditionsTeam.h" />
+    <ClInclude Include="GameRulesModules\GameRulesStatsRecording.h" />
+    <ClInclude Include="GameRulesModules\GameRulesSurvivorOneVictoryConditions.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesActorActionModule.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesAssistScoringModule.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesClientConnectionListener.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesClientScoreListener.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesDamageHandlingModule.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesEntityObjective.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesKillListener.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesModuleRMIListener.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesModulesManager.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesObjective.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesObjectivesModule.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesPickupListener.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesPlayerSetupModule.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesPlayerStatsListener.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesPlayerStatsModule.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesRevivedListener.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesRoundsListener.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesRoundsModule.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesScoringModule.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesSpawningModule.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesSpectatorModule.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesStateModule.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesSurvivorCountListener.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesTeamChangedListener.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesTeamsModule.h" />
+    <ClInclude Include="GameRulesModules\IGameRulesVictoryConditionsModule.h" />
+    <ClInclude Include="GameRulesTypes.h" />
+    <ClInclude Include="GameStartup.h" />
+    <ClInclude Include="GameStateRecorder.h" />
+    <ClInclude Include="GodMode.h" />
+    <ClInclude Include="GrabHandler.h" />
+    <ClInclude Include="Graphics\2DRenderUtils.h" />
+    <ClInclude Include="Graphics\ColorGradientManager.h" />
+    <ClInclude Include="Grenade.h" />
+    <ClInclude Include="GunTurret.h" />
+    <ClInclude Include="GunTurret_AimWhereControllingPlayerIsAiming.h" />
+    <ClInclude Include="HandGrenades.h" />
+    <ClInclude Include="Harvester.h" />
+    <ClInclude Include="HitDeathReactions.h" />
+    <ClInclude Include="HitDeathReactionsDefs.h" />
+    <ClInclude Include="HitDeathReactionsSystem.h" />
+    <ClInclude Include="HMG.h" />
+    <ClInclude Include="HomingMissile.h" />
+    <ClInclude Include="HUD\ColourFromXML.h" />
+    <ClInclude Include="HUD\ContextualInfo.h" />
+    <ClInclude Include="HUD\FlashPlayerNULL.h" />
+    <ClInclude Include="HUD\GameFlashAnimation.h" />
+    <ClInclude Include="HUD\GameFlashLogic.h" />
+    <ClInclude Include="HUD\HUD.h" />
+    <ClInclude Include="HUD\HUDAsset.h" />
+    <ClInclude Include="HUD\HUDControllerInputIcons.h" />
+    <ClInclude Include="HUD\HUDCVars.h" />
+    <ClInclude Include="HUD\HUDDefines.h" />
+    <ClInclude Include="HUD\HUDEventDispatcher.h" />
+    <ClInclude Include="HUD\HUDEventTranslator.h" />
+    <ClInclude Include="HUD\HUDMissionObjectiveSystem.h" />
+    <ClInclude Include="HUD\HUDNULLFlashVariableObject.h" />
+    <ClInclude Include="HUD\HUDObject.h" />
+    <ClInclude Include="HUD\HUDObjectFactory.h" />
+    <ClInclude Include="HUD\HUDObjectManager.h" />
+    <ClInclude Include="HUD\HUDOnScreenMessageDef.h" />
+    <ClInclude Include="HUD\HUDSilhouettes.h" />
+    <ClInclude Include="HUD\HUDState.h" />
+    <ClInclude Include="HUD\HUDStateManager.h" />
+    <ClInclude Include="HUD\HUDTester.h" />
+    <ClInclude Include="HUD\HUDUtils.h" />
+    <ClInclude Include="HUD\HUD_AIUpdater.h" />
+    <ClInclude Include="HUD\HUD_Ammo.h" />
+    <ClInclude Include="HUD\HUD_AONScoreElement.h" />
+    <ClInclude Include="HUD\HUD_ASScoreElement.h" />
+    <ClInclude Include="HUD\HUD_CDScoreElement.h" />
+    <ClInclude Include="HUD\HUD_Crosshair.h" />
+    <ClInclude Include="HUD\HUD_CTFScoreElement.h" />
+    <ClInclude Include="HUD\HUD_Debug.h" />
+    <ClInclude Include="HUD\HUD_Detector.h" />
+    <ClInclude Include="HUD\HUD_EnergyAndSuitMode.h" />
+    <ClInclude Include="HUD\HUD_IAScoreElement.h" />
+    <ClInclude Include="HUD\HUD_Impl.h" />
+    <ClInclude Include="HUD\HUD_InformationField.h" />
+    <ClInclude Include="HUD\HUD_Interactive.h" />
+    <ClInclude Include="HUD\HUD_InteractWithObject.h" />
+    <ClInclude Include="HUD\HUD_InterestPoints.h" />
+    <ClInclude Include="HUD\HUD_Logic.h" />
+    <ClInclude Include="HUD\HUD_LookAtUpdater.h" />
+    <ClInclude Include="HUD\HUD_Message.h" />
+    <ClInclude Include="HUD\HUD_MessageQueue.h" />
+    <ClInclude Include="HUD\HUD_MPSelectMenu.h" />
+    <ClInclude Include="HUD\HUD_NavPath.h" />
+    <ClInclude Include="HUD\HUD_ObjectiveDisplay.h" />
+    <ClInclude Include="HUD\HUD_PSLScoreElement.h" />
+    <ClInclude Include="HUD\HUD_Radar.h" />
+    <ClInclude Include="HUD\HUD_RadarIcon.h" />
+    <ClInclude Include="HUD\HUD_ReviveCycle.h" />
+    <ClInclude Include="HUD\HUD_SaveLoadDisplay.h" />
+    <ClInclude Include="HUD\HUD_ScannedEnemiesUpdater.h" />
+    <ClInclude Include="HUD\HUD_Scoreboard.h" />
+    <ClInclude Include="HUD\HUD_Stance.h" />
+    <ClInclude Include="HUD\HUD_SuitMenu.h" />
+    <ClInclude Include="HUD\HUD_TacticalInfo.h" />
+    <ClInclude Include="HUD\HUD_TIAScoreElement.h" />
+    <ClInclude Include="HUD\HUD_UnifiedAsset.h" />
+    <ClInclude Include="HUD\HUD_Vehicles.h" />
+    <ClInclude Include="HUD\HUD_Video.h" />
+    <ClInclude Include="HUD\HUD_Visor.h" />
+    <ClInclude Include="HUD\HUD_WeaponSelect.h" />
+    <ClInclude Include="HUD\LocalizedStringManager.h" />
+    <ClInclude Include="HUD\Objects\HUD_DogTagCollectedPopup.h" />
+    <ClInclude Include="HUD\Objects\HUD_LeavingBattle.h" />
+    <ClInclude Include="HUD\Objects\HUD_ProgressNotify.h" />
+    <ClInclude Include="HUD\Objects\HUD_ScoreNotify.h" />
+    <ClInclude Include="HUD\Objects\HUD_Tagnames.h" />
+    <ClInclude Include="HUD\ScreenLayoutManager.h" />
+    <ClInclude Include="HUD\ScreenLayoutUtils.h" />
+    <ClInclude Include="HUD\ScriptBind_HUD.h" />
+    <ClInclude Include="HUD\UIElementManager.h" />
+    <ClInclude Include="HUD\UI\IUIElement.h" />
+    <ClInclude Include="HUD\UI\UIBattleLog.h" />
+    <ClInclude Include="HUD\UI\UIButtonPromptRegion.h" />
+    <ClInclude Include="HUD\UI\UICoverEntireScreen.h" />
+    <ClInclude Include="HUD\UI\UIDeathCam.h" />
+    <ClInclude Include="HUD\UI\UIElement.h" />
+    <ClInclude Include="HUD\UI\UIElementFactory.h" />
+    <ClInclude Include="HUD\UI\UIHitIndicators.h" />
+    <ClInclude Include="HUD\UI\UIImageElement.h" />
+    <ClInclude Include="HUD\UI\UIMinimapTextureElement.h" />
+    <ClInclude Include="HUD\UI\UINewDamageIndicator.h" />
+    <ClInclude Include="HUD\UI\UIObjectives.h" />
+    <ClInclude Include="HUD\UI\UIPerkIconSet.h" />
+    <ClInclude Include="HUD\UI\UIPrematch.h" />
+    <ClInclude Include="HUD\UI\UIScorePopup.h" />
+    <ClInclude Include="HUD\UI\UISimpleBar.h" />
+    <ClInclude Include="HUD\UI\UISpectatorCam.h" />
+    <ClInclude Include="HUD\UI\UISubElement.h" />
+    <ClInclude Include="HUD\UI\UITagNames.h" />
+    <ClInclude Include="HUD\UI\UITextElement.h" />
+    <ClInclude Include="Hunter.h" />
+    <ClInclude Include="IBasicEventListener.h" />
+    <ClInclude Include="ICameraMode.h" />
+    <ClInclude Include="IKTorsoAim_Helper.h" />
+    <ClInclude Include="ImpulseBeam.h" />
+    <ClInclude Include="ImpulseBeamProjectile.h" />
+    <ClInclude Include="InteractiveActionController.h" />
+    <ClInclude Include="IPerk.h" />
+    <ClInclude Include="IPlayerInput.h" />
+    <ClInclude Include="IPlayerUpdateListener.h" />
+    <ClInclude Include="IronSight.h" />
+    <ClInclude Include="ITelemetryCollector.h" />
+    <ClInclude Include="Item.h" />
+    <ClInclude Include="ItemDefinitions.h" />
+    <ClInclude Include="ItemParamReader.h" />
+    <ClInclude Include="ItemScheduler.h" />
+    <ClInclude Include="ItemSharedParams.h" />
+    <ClInclude Include="ItemString.h" />
+    <ClInclude Include="ITransformationPinning.h" />
+    <ClInclude Include="Javelin.h" />
+    <ClInclude Include="JavelinMissile.h" />
+    <ClInclude Include="JAW.h" />
+    <ClInclude Include="KVoltBullet.h" />
+    <ClInclude Include="LaptopUtil.h" />
+    <ClInclude Include="Laser.h" />
+    <ClInclude Include="LCD\EZ_LCD.h" />
+    <ClInclude Include="LCD\EZ_LCD_Defines.h" />
+    <ClInclude Include="LCD\EZ_LCD_Page.h" />
+    <ClInclude Include="LCD\LCDAnimatedBitmap.h" />
+    <ClInclude Include="LCD\LCDBase.h" />
+    <ClInclude Include="LCD\LCDBitmap.h" />
+    <ClInclude Include="LCD\LCDCollection.h" />
+    <ClInclude Include="LCD\LCDGfx.h" />
+    <ClInclude Include="LCD\LCDIcon.h" />
+    <ClInclude Include="LCD\LCDManager.h" />
+    <ClInclude Include="LCD\LCDOutput.h" />
+    <ClInclude Include="LCD\LCDProgressBar.h" />
+    <ClInclude Include="LCD\LCDScrollingText.h" />
+    <ClInclude Include="LCD\LCDStreamingText.h" />
+    <ClInclude Include="LCD\LCDText.h" />
+    <ClInclude Include="LCD\LCDWrapper.h" />
+    <ClInclude Include="LCD\lglcd.h" />
+    <ClInclude Include="LookAim_Helper.h" />
+    <ClInclude Include="LTAG.h" />
+    <ClInclude Include="LTAGGrenade.h" />
+    <ClInclude Include="LTagSingle.h" />
+    <ClInclude Include="Melee.h" />
+    <ClInclude Include="MeleeCollisionHelper.h" />
+    <ClInclude Include="Menus\CreateGame.h" />
+    <ClInclude Include="Menus\FlashMenuButtonHandler.h" />
+    <ClInclude Include="Menus\FlashMenuObject.h" />
+    <ClInclude Include="Menus\FlashMenuScreen.h" />
+    <ClInclude Include="Menus\GameNetworkProfile.h" />
+    <ClInclude Include="Menus\MPHub.h" />
+    <ClInclude Include="Menus\MPLobbyUI.h" />
+    <ClInclude Include="Menus\MultiplayerMenu.h" />
+    <ClInclude Include="Menus\OptionsManager.h" />
+    <ClInclude Include="Menus\QuickGame.h" />
+    <ClInclude Include="MikeBullet.h" />
+    <ClInclude Include="MindControl.h" />
+    <ClInclude Include="MindControlConsole.h" />
+    <ClInclude Include="MindControlInput.h" />
+    <ClInclude Include="MissileCountermeasuresPerk.h" />
+    <ClInclude Include="MountedGunController.h" />
+    <ClInclude Include="NanoModeArmor.h" />
+    <ClInclude Include="NanoModePower.h" />
+    <ClInclude Include="NanoModeStealth.h" />
+    <ClInclude Include="NanoModeTactical.h" />
+    <ClInclude Include="NanoSuitDefs.h" />
+    <ClInclude Include="NanoSuitParams.h" />
+    <ClInclude Include="NanoSuit_v2.h" />
+    <ClInclude Include="NetInputChainDebug.h" />
+    <ClInclude Include="NetPlayerInput.h" />
+    <ClInclude Include="Network\Lobby\CryLobbySessionHandler.h" />
+    <ClInclude Include="Network\Lobby\GameBrowser.h" />
+    <ClInclude Include="Network\Lobby\GameLobby.h" />
+    <ClInclude Include="Network\Lobby\Xenon_LobbyDefinitions.h" />
+    <ClInclude Include="Nodes\AINodes.h" />
+    <ClInclude Include="Nodes\ColorGradientNode.h" />
+    <ClInclude Include="Nodes\FlowConvoyNode.h" />
+    <ClInclude Include="Nodes\G2FlowBaseNode.h" />
+    <ClInclude Include="Nodes\HUDNodes.h" />
+    <ClInclude Include="Observer.h" />
+    <ClInclude Include="OrganicMotion\omsdktypes.h" />
+    <ClInclude Include="OrganicMotion\OrganicMotionClient.h" />
+    <ClInclude Include="OrganicMotion\SDKClientFactory.h" />
+    <ClInclude Include="OrganicMotion\sdkclientinterfaces.h" />
+    <ClInclude Include="Perk.h" />
+    <ClInclude Include="PerkDbgDisplay.h" />
+    <ClInclude Include="PerkIconData.h" />
+    <ClInclude Include="PerkSonarVision.h" />
+    <ClInclude Include="PersistantStats.h" />
+    <ClInclude Include="PhantomPerk.h" />
+    <ClInclude Include="PickAndThrowWeapon.h" />
+    <ClInclude Include="Pinger.h" />
+    <ClInclude Include="PingerDetectorBurst.h" />
+    <ClInclude Include="PingerMovementController.h" />
+    <ClInclude Include="Pinger_Mechanics.h" />
+    <ClInclude Include="Plant.h" />
+    <ClInclude Include="Player.h" />
+    <ClInclude Include="PlayerCamera.h" />
+    <ClInclude Include="PlayerHologram.h" />
+    <ClInclude Include="PlayerInput.h" />
+    <ClInclude Include="PlayerModifiableValues.h" />
+    <ClInclude Include="PlayerMovement.h" />
+    <ClInclude Include="PlayerMovementController.h" />
+    <ClInclude Include="PlayerNavPath.h" />
+    <ClInclude Include="PlayerNavPathAgent.h" />
+    <ClInclude Include="PlayerNavPathGraph.h" />
+    <ClInclude Include="PlayerNavPathPoint.h" />
+    <ClInclude Include="PlayerNavPathTagPointCloud.h" />
+    <ClInclude Include="PlayerPerkParticleInfo.h" />
+    <ClInclude Include="PlayerPlugin.h" />
+    <ClInclude Include="PlayerPlugin_CurrentlyTargetting.h" />
+    <ClInclude Include="PlayerPlugin_Interaction.h" />
+    <ClInclude Include="PlayerPlugin_Perk_AutoTarget.h" />
+    <ClInclude Include="PlayerPlugin_Perk_ModifyDamageBasedOnAngle.h" />
+    <ClInclude Include="PlayerPlugin_Perk_ModifyValues.h" />
+    <ClInclude Include="PlayerPlugin_Perk_SniperCountermeasures.h" />
+    <ClInclude Include="PlayerPlugin_Perk_TeamPerkWithTimeout.h" />
+    <ClInclude Include="PlayerPlugin_ScoreRewards.h" />
+    <ClInclude Include="PlayerProgression.h" />
+    <ClInclude Include="PlayerRotation.h" />
+    <ClInclude Include="PlayerVisTable.h" />
+    <ClInclude Include="Projectile.h" />
+    <ClInclude Include="ProximityPerk.h" />
+    <ClInclude Include="Radio.h" />
+    <ClInclude Include="Rapid.h" />
+    <ClInclude Include="Recoil.h" />
+    <ClInclude Include="RecordingBuffer.h" />
+    <ClInclude Include="RecordingSystem.h" />
+    <ClInclude Include="RecursiveDimensionalClustering.h" />
+    <ClInclude Include="ReferenceWeapon.h" />
+    <ClInclude Include="ResistantPerk.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="Rock.h" />
+    <ClInclude Include="Rocket.h" />
+    <ClInclude Include="SatelliteStrike.h" />
+    <ClInclude Include="SatStrikePerk.h" />
+    <ClInclude Include="Scope.h" />
+    <ClInclude Include="Scout.h" />
+    <ClInclude Include="ScreenEffects.h" />
+    <ClInclude Include="ScriptBind_Actor.h" />
+    <ClInclude Include="ScriptBind_Game.h" />
+    <ClInclude Include="ScriptBind_GameRules.h" />
+    <ClInclude Include="ScriptBind_HitDeathReactions.h" />
+    <ClInclude Include="ScriptBind_Item.h" />
+    <ClInclude Include="ScriptBind_Weapon.h" />
+    <ClInclude Include="ScriptControlledPhysics.h" />
+    <ClInclude Include="ScriptUtils.h" />
+    <ClInclude Include="SelfDestructPerk.h" />
+    <ClInclude Include="ServerGameTokenSynch.h" />
+    <ClInclude Include="ServerSynchedStorage.h" />
+    <ClInclude Include="Shark.h" />
+    <ClInclude Include="SharkMovementController.h" />
+    <ClInclude Include="Shotgun.h" />
+    <ClInclude Include="SilentFeetPerk.h" />
+    <ClInclude Include="Single.h" />
+    <ClInclude Include="SkeletonAlignedParticleCreator.h" />
+    <ClInclude Include="SkillKill.h" />
+    <ClInclude Include="SmokeBlastPerk.h" />
+    <ClInclude Include="SniperSingle.h" />
+    <ClInclude Include="SPAnalyst.h" />
+    <ClInclude Include="Spotter.h" />
+    <ClInclude Include="SpotterMovementController.h" />
+    <ClInclude Include="SShootHelper.h" />
+    <ClInclude Include="StampPerk.h" />
+    <ClInclude Include="StatHelpers.h" />
+    <ClInclude Include="StatsAgent.h" />
+    <ClInclude Include="StatsRecordingMgr.h" />
+    <ClInclude Include="StdAfx.h" />
+    <ClInclude Include="StealthKill.h" />
+    <ClInclude Include="SuitDisruptionField.h" />
+    <ClInclude Include="SuitModeProgression.h" />
+    <ClInclude Include="SuitShapeDeformation.h" />
+    <ClInclude Include="SynchedStorage.h" />
+    <ClInclude Include="TacBullet.h" />
+    <ClInclude Include="TacticalManager.h" />
+    <ClInclude Include="TagBullet.h" />
+    <ClInclude Include="TeamPerks.h" />
+    <ClInclude Include="TelemetryCollector.h" />
+    <ClInclude Include="Testing\AutoTester.h" />
+    <ClInclude Include="Testing\FeatureTester.h" />
+    <ClInclude Include="ThreatDetectorPerk.h" />
+    <ClInclude Include="Throw.h" />
+    <ClInclude Include="ThrowableWeapon.h" />
+    <ClInclude Include="ThrowEx.h" />
+    <ClInclude Include="TracerManager.h" />
+    <ClInclude Include="TrackerPerk.h" />
+    <ClInclude Include="TransformationPinning.h" />
+    <ClInclude Include="Trooper.h" />
+    <ClInclude Include="TunnelingGrenade.h" />
+    <ClInclude Include="Utility\CryFixedArray.h" />
+    <ClInclude Include="Utility\CryHash.h" />
+    <ClInclude Include="Utility\CryWatch.h" />
+    <ClInclude Include="Utility\DesignerWarning.h" />
+    <ClInclude Include="Utility\SingleAllocTextBlock.h" />
+    <ClInclude Include="Utility\StringUtils.h" />
+    <ClInclude Include="VehicleActionAutomaticDoor.h" />
+    <ClInclude Include="VehicleActionDeployRope.h" />
+    <ClInclude Include="VehicleActionEntityAttachment.h" />
+    <ClInclude Include="VehicleActionLandingGears.h" />
+    <ClInclude Include="VehicleClient.h" />
+    <ClInclude Include="VehicleDamageBehaviorBurn.h" />
+    <ClInclude Include="VehicleDamageBehaviorCameraShake.h" />
+    <ClInclude Include="VehicleDamageBehaviorCollisionEx.h" />
+    <ClInclude Include="VehicleDamageBehaviorExplosion.h" />
+    <ClInclude Include="VehicleDamageBehaviorTire.h" />
+    <ClInclude Include="VehicleHMG.h" />
+    <ClInclude Include="VehicleMovementAmphibious.h" />
+    <ClInclude Include="VehicleMovementArcadeWheeled.h" />
+    <ClInclude Include="VehicleMovementBase.h" />
+    <ClInclude Include="VehicleMovementHelicopter.h" />
+    <ClInclude Include="VehicleMovementHovercraft.h" />
+    <ClInclude Include="VehicleMovementStdBoat.h" />
+    <ClInclude Include="VehicleMovementStdWheeled.h" />
+    <ClInclude Include="VehicleMovementTank.h" />
+    <ClInclude Include="VehicleMovementTweaks.h" />
+    <ClInclude Include="VehicleMovementVTOL.h" />
+    <ClInclude Include="VehicleWeapon.h" />
+    <ClInclude Include="Vehicle\VehicleMovementDummy.h" />
+    <ClInclude Include="Vehicle\VehicleViewGameBase.h" />
+    <ClInclude Include="Vehicle\VehicleViewSteer.h" />
+    <ClInclude Include="VolatileSpike.h" />
+    <ClInclude Include="Voting.h" />
+    <ClInclude Include="Weapon.h" />
+    <ClInclude Include="WeaponAttachmentManager.h" />
+    <ClInclude Include="WeaponFPAiming.h" />
+    <ClInclude Include="WeaponSharedParams.h" />
+    <ClInclude Include="WeaponSystem.h" />
+    <ClInclude Include="WeaponWithPickupTimer.h" />
+    <ClInclude Include="XMLStatsSerializer.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="OrganicMotion\SDKClientLib.lib" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\Launcher\Cursor_White.cur" />
+    <None Include="Crysis.ico" />
+    <None Include="GameActions.actions" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="GameDll.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

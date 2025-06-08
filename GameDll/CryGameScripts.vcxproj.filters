@@ -1,0 +1,3298 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Scripts">
+      <UniqueIdentifier>{383f18b2-aeec-4361-9220-a907baa9bd05}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\PerformanceTests">
+      <UniqueIdentifier>{647894f6-08cf-47c1-8c12-ebca0160f32b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI">
+      <UniqueIdentifier>{336af209-771f-42bb-a449-35fde4030fc9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Communication">
+      <UniqueIdentifier>{d5632e92-0265-43cb-91e9-072426772423}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Coordination">
+      <UniqueIdentifier>{8457b70f-a8e8-4c22-b36a-13a1c294f902}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors">
+      <UniqueIdentifier>{8ad42826-9563-4ec7-baad-c27d2d85c73e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Aliens">
+      <UniqueIdentifier>{289b1207-f639-4024-9694-1374e3e462fc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Aliens\Guard">
+      <UniqueIdentifier>{da6fae8c-3671-471c-b23c-a5e0b9c31b4f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Aliens\Hunter">
+      <UniqueIdentifier>{34aefb34-91b2-4471-b8ac-cb6b89e8c679}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Aliens\Scout">
+      <UniqueIdentifier>{b58d0ef4-e210-46b6-87c5-9a19fa9cbc32}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Aliens\ScoutMOAC">
+      <UniqueIdentifier>{d4d6a7ae-1f2d-47f0-b5c9-298c9544c72a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Aliens\Trooper">
+      <UniqueIdentifier>{aca8742b-f708-42a6-8c0f-bbfb89612ce6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Aliens\Warrior">
+      <UniqueIdentifier>{823b3255-be94-48ce-a230-8a047e225cd9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens">
+      <UniqueIdentifier>{f31a392b-74b2-4738-8820-1217e31819c2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens\AlienGrunt">
+      <UniqueIdentifier>{d0c56a1f-d236-46f9-ba4f-a45fb2e24eac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens\AlienHeavy">
+      <UniqueIdentifier>{9aead258-1959-408c-92dc-4e26a8bb8767}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens\AlienPinger">
+      <UniqueIdentifier>{99a9176c-d821-42ee-87a0-0f7ce8898c10}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens\AlienStalker">
+      <UniqueIdentifier>{5c352a0d-863b-4c11-91b8-efd75f15f3a8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewAliens\AlienTick">
+      <UniqueIdentifier>{7967f693-8682-473b-a793-a7133b55d000}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewHumans">
+      <UniqueIdentifier>{1ca681f7-966d-47a9-a048-8b3693862723}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewHumans\HumanGrunt">
+      <UniqueIdentifier>{dcf3f43c-2c9b-4eb2-8892-dc6630742abb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination">
+      <UniqueIdentifier>{e5951d8d-0078-49a4-95f0-30fd24df7c8d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\Assault">
+      <UniqueIdentifier>{1c2d62bb-c602-43ba-9787-025a6d7675b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\FriendlyDeath">
+      <UniqueIdentifier>{38a26195-9136-4152-a6ac-883bf0bdb2e9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities">
+      <UniqueIdentifier>{4c2d2fb3-4a8b-4429-af48-7e23afd89740}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\Camper">
+      <UniqueIdentifier>{13d13f21-28b5-4e1c-ab84-dcadc4d9c8c2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\Cover2">
+      <UniqueIdentifier>{703a275f-3eb0-4bef-92de-a33481247811}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\Cover3">
+      <UniqueIdentifier>{e602ffc2-d84f-40c8-b052-c4de389159ac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\CoverUser">
+      <UniqueIdentifier>{79c538c0-3526-47cb-9672-eda1898f9d5b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\demo">
+      <UniqueIdentifier>{6fc2768f-5bc7-47ca-8418-d1b67f9b6db3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\Drone">
+      <UniqueIdentifier>{fad71d22-021e-4b33-ab09-555a51585c85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\FollowerNPC">
+      <UniqueIdentifier>{b8d5de15-3163-4e7d-a928-fdc76fe25013}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\FriendlyNPC">
+      <UniqueIdentifier>{74a7a65b-76f1-4588-b67f-03c6f1414775}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\Harvester">
+      <UniqueIdentifier>{20ae85f4-b736-4f23-afcb-fefa07a3f472}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\HumanBase">
+      <UniqueIdentifier>{d9d41c74-c612-4ddd-a709-08c2f3b118b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\Player">
+      <UniqueIdentifier>{ade9338b-9f88-4b96-8b0c-65cd5c4bfa72}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\SHARED">
+      <UniqueIdentifier>{35b6c5a1-ea1b-4acd-8dd1-422c1a13c8ad}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\SHARED\Combat">
+      <UniqueIdentifier>{cbcd7bbb-8a8a-480c-9cc1-33786694347e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\SHARED\InVehicle">
+      <UniqueIdentifier>{c8e49f2e-e704-4aa7-bfc6-6f2286577716}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\SHARED\Jobs">
+      <UniqueIdentifier>{40e81068-6ab4-4dfa-8452-e63670bff6bf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\SHARED\Other">
+      <UniqueIdentifier>{cdfc1bb4-af40-45d3-aa34-74509212a643}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\Sneaker">
+      <UniqueIdentifier>{6ad5cbb8-af59-4ffa-956a-f5b103d9652d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\Spotter">
+      <UniqueIdentifier>{635aae0b-17fb-45d0-9281-7699d92b8d01}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\Suit">
+      <UniqueIdentifier>{c3c21ec0-b0cf-4c69-8f2c-b482d4d8588f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\SuitBoss">
+      <UniqueIdentifier>{c66ff31e-0259-4bfd-8ca2-e34a5cd6c1f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\SuitHurricane">
+      <UniqueIdentifier>{7aa2f932-86ce-48d7-870b-3f6e563e315f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\SuitSniper">
+      <UniqueIdentifier>{9fd2bfec-b998-442a-a042-e34a6b3f5801}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\TeamLeaders">
+      <UniqueIdentifier>{ae1ff79d-3f92-445a-8b8a-236ec93e49aa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\Personalities\WatchTowerGuard">
+      <UniqueIdentifier>{0214fdce-8e45-4614-8a58-f138a799e7ab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES">
+      <UniqueIdentifier>{109136ba-94f9-472c-82a5-c758ec9dfbf6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\AAA">
+      <UniqueIdentifier>{e9eb7cee-4675-4c3d-9797-e80a1852b198}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\APC">
+      <UniqueIdentifier>{e662e6df-136f-4672-87f8-60023dfa4d5e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\BOAT">
+      <UniqueIdentifier>{d0c20c51-54bf-4faf-9aed-58ca992e5f39}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\CAR">
+      <UniqueIdentifier>{c2a6f38f-e35c-4443-abf4-6c082e22c20a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\HELIAGGRESSIVE">
+      <UniqueIdentifier>{38a0d5fe-a932-4846-9200-ccbb4d10f517}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\HELICOPTER">
+      <UniqueIdentifier>{b2cefeea-c7a4-4cab-9664-78264ae42716}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\PATROLBOAT">
+      <UniqueIdentifier>{0e6c7211-7779-4a71-8ed0-fc200824a084}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\TANK">
+      <UniqueIdentifier>{d6b7dce3-dfd9-4efd-84aa-c3d9d0cf8d72}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\TANKCLOSE">
+      <UniqueIdentifier>{ce929d70-86d8-4615-a5b8-8c18098d75ca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\TANKFIXED">
+      <UniqueIdentifier>{13ed268a-637f-4f51-9b7d-935b6801bcff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\VTOL">
+      <UniqueIdentifier>{e61e765c-37b3-4c02-bade-1bf38b48af73}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Behaviors\VEHICLES\WARRIOR">
+      <UniqueIdentifier>{f8a330b7-1040-4454-b474-a85b2e207c98}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Characters">
+      <UniqueIdentifier>{e0ceee06-8aa0-4647-ae02-e05371cab537}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Characters\Aliens">
+      <UniqueIdentifier>{835fe226-7306-4b1c-9bf0-bf0ad92fe889}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Characters\NewAliens">
+      <UniqueIdentifier>{8fba302c-779b-4c48-8740-8e0e92ed3f72}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Characters\NewHumans">
+      <UniqueIdentifier>{ecc8e0d7-baec-41a3-8ffe-1800a3282368}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Characters\Personalities">
+      <UniqueIdentifier>{3eb0dac6-5db1-4f6f-8748-1e6f04f63b82}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Characters\VEHICLES">
+      <UniqueIdentifier>{22459c4d-77a6-4e6c-94c9-062ca6886a92}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Formations">
+      <UniqueIdentifier>{cbc70e50-361b-4119-8d24-fc166d1f1584}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\GoalPipes">
+      <UniqueIdentifier>{c975c6b7-fcd1-40a9-8c39-b41e33f30237}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Logic">
+      <UniqueIdentifier>{bdf6e26c-3d3b-41ac-b988-bda1e8e41cda}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Packs">
+      <UniqueIdentifier>{4b62ce6a-242c-4c8d-b8f7-f7e3eb1f2282}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\Packs\Animation">
+      <UniqueIdentifier>{985ed838-9d5b-4315-bfee-079f97490840}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\AI\TPS">
+      <UniqueIdentifier>{d6952d22-c831-4b0c-8940-1380c1b09f62}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\BehaviorTree">
+      <UniqueIdentifier>{25895d4a-5a56-4063-8d27-9419ec1615af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\BehaviorTree\ActivationConditions">
+      <UniqueIdentifier>{13d30ce3-7e46-4e00-913b-a48854e0ebb9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\BehaviorTree\Profiles">
+      <UniqueIdentifier>{2182dbbf-30be-4b95-b10f-5292e2234e7d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\BehaviorTree\Trees">
+      <UniqueIdentifier>{cf4522b4-6c2c-4873-9fdf-8d826a2632ea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities">
+      <UniqueIdentifier>{ad5179e0-b25f-4b2d-8e3d-eb87856ca1eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\actor">
+      <UniqueIdentifier>{9adc36e0-e1b3-4b9a-8342-748fc8b51f42}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\actor\Parameters">
+      <UniqueIdentifier>{a4ca0575-3554-4f1d-8015-8910f58145b2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\AI">
+      <UniqueIdentifier>{3940797b-c629-4523-8462-a45fb4905518}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\AI\Aliens">
+      <UniqueIdentifier>{1ae8c6a5-f952-42bf-b0bc-119b7dfcd70c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\AI\Misc">
+      <UniqueIdentifier>{1ed12761-19f4-496d-adc7-86c9a755af61}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\AI\NewAliens">
+      <UniqueIdentifier>{da6a4e2e-1ba1-409f-a9e2-a036b1e79703}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\AI\NewHumans">
+      <UniqueIdentifier>{303e9e65-c311-4159-88a5-5f42ed9a4cb8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\AI\Prototype">
+      <UniqueIdentifier>{bb982887-b57f-4ffb-aff4-98cb9696943a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\AI\Shared">
+      <UniqueIdentifier>{36349ba2-e6f3-4aa3-961b-84a0b4fc8676}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\AISpawners">
+      <UniqueIdentifier>{5cb35b20-eda5-45d7-9eb8-9f611114822b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Boids">
+      <UniqueIdentifier>{2b3d3e08-b29f-48f5-bdb3-223fbbac81aa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\ContextualNavigation">
+      <UniqueIdentifier>{c5d35637-53b7-4a06-8423-3b07ad99a296}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Default">
+      <UniqueIdentifier>{00c61fb8-e651-4faa-8436-e5a2c9692770}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Doors">
+      <UniqueIdentifier>{2a5c305b-8ec1-45a4-88a4-e6e1e556d6c8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Elevators">
+      <UniqueIdentifier>{01bb603e-4dfd-4573-8d1a-cc700f8d8518}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Environment">
+      <UniqueIdentifier>{c016efc1-df67-4109-9cbd-25ff2a5e21bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\HUD">
+      <UniqueIdentifier>{1d08f92e-bd0e-4460-93bd-77df0d4096eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items">
+      <UniqueIdentifier>{2c2f872d-39c1-4a8a-8a19-10ddec1b67c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2">
+      <UniqueIdentifier>{290f629d-f7cb-4f84-a4eb-31addf556ced}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Accessories">
+      <UniqueIdentifier>{b2cdf63e-55c3-4407-90b1-e94de84e7fba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Ammo">
+      <UniqueIdentifier>{dae4d279-ee52-4d18-9dab-fd006fea12f4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Ammo\Aliens">
+      <UniqueIdentifier>{705f11e8-bace-480d-a2c8-d42760445c75}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Ammo\Humans">
+      <UniqueIdentifier>{d6920b34-76e1-40f8-bfde-bb0e14414c2c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Ammo\Perks">
+      <UniqueIdentifier>{993c4d2c-d4a9-43c6-9f15-4901497eb51c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Ammo\Vehicles">
+      <UniqueIdentifier>{9167f90a-8cfb-4591-ac84-806825b6a6fc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Gamemodes">
+      <UniqueIdentifier>{643246b9-049f-4b7b-ae2a-923050ac432a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Weapons">
+      <UniqueIdentifier>{b68b2bb5-1def-4e2f-811b-6a36e8cda609}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Weapons\Aliens">
+      <UniqueIdentifier>{f6962f8e-5710-4917-91bb-8debf5c29d9a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Weapons\Debug">
+      <UniqueIdentifier>{57a611c8-d590-4b85-bace-f7ca589c210c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Weapons\Humans">
+      <UniqueIdentifier>{4d9f5c92-ba7b-40ae-8a87-ba33b719596c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Items\Crysis2\Weapons\Vehicles">
+      <UniqueIdentifier>{78094c14-c4c5-448a-ae63-c43b2eeea329}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Lights">
+      <UniqueIdentifier>{49ef946c-9b98-40ed-9781-dddea2d80d97}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Multiplayer">
+      <UniqueIdentifier>{7c72a61d-d67c-452b-b081-b83c547c1ad8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\NanoSuit">
+      <UniqueIdentifier>{fd59ad40-7570-4931-8acd-dd5afbf5bae3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Others">
+      <UniqueIdentifier>{7ec7a989-341c-48a2-9cde-e785952be3ea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Particle">
+      <UniqueIdentifier>{d80ba63c-013f-4067-986d-e361b4cf9ea6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Physics">
+      <UniqueIdentifier>{d6bebdff-ffe7-4c51-ae32-9855e36c2779}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\PlayerInteractive">
+      <UniqueIdentifier>{965bcd55-a984-4c74-b037-86686599d660}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Render">
+      <UniqueIdentifier>{3690abbd-40c4-4247-a3be-861142f4a600}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Sound">
+      <UniqueIdentifier>{851fb3c9-6de0-421f-9cee-c154e3107466}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Triggers">
+      <UniqueIdentifier>{2ce82fcc-1840-4f92-ae7b-f26073fde56a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Vehicles">
+      <UniqueIdentifier>{6e2ea58e-fa34-4ac1-a94e-fe244768993d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Vehicles\DamagesTemplates">
+      <UniqueIdentifier>{304c589f-c839-4e6e-870b-16f865636229}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Vehicles\Implementations">
+      <UniqueIdentifier>{17cdb76d-f8bb-4e95-a029-bd3132316252}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Vehicles\Implementations\Xml">
+      <UniqueIdentifier>{5955a228-fd39-4919-ab5d-8108025ac8da}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\Vehicles\Lights">
+      <UniqueIdentifier>{7969d7ba-43da-4715-9208-87056b175a04}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\ZeroG">
+      <UniqueIdentifier>{caf529e4-8ebd-4ac1-84a7-b50c59952c6b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Entities\_Archive">
+      <UniqueIdentifier>{1497ce2a-904c-4276-8dec-ebfc9c2df9f6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Expressions">
+      <UniqueIdentifier>{4c352be5-7d67-4374-90a1-bab3650b55f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\FeatureTests">
+      <UniqueIdentifier>{f03d3609-0091-4e23-9dec-1627a789b32c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\FlowNodes">
+      <UniqueIdentifier>{5d537cdc-3289-462e-bb95-14b88413e085}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\FrontEnd">
+      <UniqueIdentifier>{843065ee-ca3d-4254-9e12-16f942f9e8c2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\GameRules">
+      <UniqueIdentifier>{33e5777c-884a-4ffb-9aa3-4938ace29d1c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\HUD">
+      <UniqueIdentifier>{2b8a2528-95f8-47a0-a6a2-b7055896950b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Network">
+      <UniqueIdentifier>{c163198b-c9d5-4a7c-9220-3b8ea43d3532}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\old">
+      <UniqueIdentifier>{a97418c4-644c-486e-aa6d-9a9728a2f52d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\old\UI">
+      <UniqueIdentifier>{c3277e2a-a2cd-4391-a6be-227190863f95}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\PerkInfo">
+      <UniqueIdentifier>{a1c20467-ff4f-421b-94de-47ba73ead13c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Progression">
+      <UniqueIdentifier>{f224602d-7559-42e0-b0f8-4d4082daa4a6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Sounds">
+      <UniqueIdentifier>{82b43bee-9ce0-4684-bfdf-2e4617404a81}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\UI">
+      <UniqueIdentifier>{617edbaa-2281-4214-bcbb-6a67938d9e21}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scripts\Utils">
+      <UniqueIdentifier>{397175f0-505c-4040-8ab8-89ec20f0b255}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\..\GameCrysis2\Scripts\AnimPrototyping.xml">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BALANCING.lua">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\callbacks.txt">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\common.lua">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\FontColors.txt">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\gameCodeCoverage.xml">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\lua_funcs.txt">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\main.lua">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Map.lua">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\physics.lua">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\saveutils.lua">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Shooter.xml">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\TransitionTableSample.xml">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Tweaks.lua">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\TweaksConfig.lua">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\TweakSystem.lua">
+      <Filter>Scripts</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\PerformanceTests\pier_flycam.cfg">
+      <Filter>Scripts\PerformanceTests</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\PerformanceTests\pier_flycam_addplayers.cfg">
+      <Filter>Scripts\PerformanceTests</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\PerformanceTests\pier_stresstest.cfg">
+      <Filter>Scripts\PerformanceTests</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\aiconfig.lua">
+      <Filter>Scripts\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Anchor.lua">
+      <Filter>Scripts\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\lookup.xml">
+      <Filter>Scripts\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\pathfindProperties.lua">
+      <Filter>Scripts\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\PerceptionConfigurations.xml">
+      <Filter>Scripts\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\TacticalPositionManager.lua">
+      <Filter>Scripts\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Communication\BasicCommunications.xml">
+      <Filter>Scripts\AI\Communication</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Communication\ChannelConfig.xml">
+      <Filter>Scripts\AI\Communication</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Coordination\Alerted.xml">
+      <Filter>Scripts\AI\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Coordination\Combat.xml">
+      <Filter>Scripts\AI\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Coordination\Coordination.lua">
+      <Filter>Scripts\AI\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Coordination\GroupMemberDeath.xml">
+      <Filter>Scripts\AI\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\ai.lua">
+      <Filter>Scripts\AI\Behaviors</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\AIBehaviour.lua">
+      <Filter>Scripts\AI\Behaviors</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\DEFAULT.lua">
+      <Filter>Scripts\AI\Behaviors</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Template.lua">
+      <Filter>Scripts\AI\Behaviors</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\GUARDDEFAULT.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\SCOUTDEFAULT.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\TROOPERDEFAULT.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Guard\GuardDumb.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Guard</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Guard\GuardNeueCombat.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Guard</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Guard\GuardNeueIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Guard</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Hunter\HunterAttack.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Hunter</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Hunter\HunterIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Hunter</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Hunter\HunterPatrol.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Hunter</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Scout\ScoutAttack.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Scout</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Scout\ScoutIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Scout</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Scout\ScoutRecoil.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Scout</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Scout\ScoutSearch.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Scout</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\ScoutMOAC\ScoutMOACAttack.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\ScoutMOAC</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\ScoutMOAC\ScoutMOACDefault.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\ScoutMOAC</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\ScoutMOAC\ScoutMOACIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\ScoutMOAC</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\ScoutMOAC\ScoutMOACPatrol.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\ScoutMOAC</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrGroupCoverSearch.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrGroupSearch.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrooperAttack.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrooperAttackJump.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrooperAttackMelee.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrooperAttackMoar.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrooperAttackPursue.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrooperAttackSpecialAction.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrooperAttackSwitchPosition.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrooperAttackSwitchPositionMelee.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrooperDodge.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrooperDumb.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrooperFunctions.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrooperGrabbedByScout.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrooperIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrooperInterested.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrooperSearch.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrooperShootOnRock.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrooperShootOnSpot.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrooperShootOnWall.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Trooper\TrooperThreatened.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Trooper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Aliens\Warrior\WarriorIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Aliens\Warrior</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienBaseBehavior.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntAlertedInvestigateInterested.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntAlertedInvestigateThreatened.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntCallReinforcements.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntCombatAssault.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntCombatFarRange.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntCombatInCover.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntCombatOptimalRange.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntCombatSearchApproach.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntCombatSearchScanner.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntCombatTargetObject.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntCombatUnderPressure.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntDefendCombat.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntDefendIdle.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntDefendInCover.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntDefendUnderPressure.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntForcedExecute.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienGrunt\AlienGruntIdle.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyAlertedInvestigateInterested.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyAlertedInvestigateThreatened.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyBaseBehavior.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyCombatAssault.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyCombatFarRange.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyCombatMeleeCharge.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyCombatOptimalRange.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyCombatSearchApproach.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyCombatSearchClose.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyCombatTargetObject.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyForcedExecute.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienHeavy\AlienHeavyIdle.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienHeavy</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienPinger\PingerAlerted.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienPinger</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienPinger\PingerAttack.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienPinger</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienPinger\PingerBaseBehavior.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienPinger</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienPinger\PingerDamaged.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienPinger</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienPinger\PingerIdle.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienPinger</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienPinger\PingerLookAround.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienPinger</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienPinger\PingerPatrolArea.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienPinger</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerAlertedInvestigateInterested.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerAlertedInvestigateThreatened.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerCallReinforcements.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerCombatAggressive.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerCombatAssault.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerCombatFarRange.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerCombatMeleeAttack.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerCombatOptimalRange.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerCombatSearchApproach.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerCombatSearchVisor.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerCombatTargetObject.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerForcedExecute.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerIdle.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienStalker\AlienStalkerUnderPressure.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienStalker</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienTick\AlienTickDeliverBiomass.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienTick</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewAliens\AlienTick\AlienTickIdle.lua">
+      <Filter>Scripts\AI\Behaviors\NewAliens\AlienTick</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanBaseBehavior.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntAlertedInvestigateInterested.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntAlertedInvestigateThreatened.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntAvoidImmediateThreat.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntCallReinforcements.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntCloseRange.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntCombatAssault.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntCombatFarRange.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntCombatInCover.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntCombatOptimalRange.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntCombatSearchApproach.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntCombatSearchScanner.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntCombatTargetObject.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntCombatUnderPressure.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntDefendCombat.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntDefendIdle.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntDefendInCover.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntDefendUnderPressure.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntForcedExecute.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntIdle.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntLowAmmo.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\HumanGruntUseMountedWeapon.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\HumanGruntCoverFire.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\HumanGruntFlankLeft.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\HumanGruntFlankRight.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\HumanGruntReload.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\HumanGruntThrowFlashGrenade.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\HumanGruntThrowFragGrenade.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\HumanGruntThrowSmokeGrenade.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\Assault\HumanGruntAssault.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\Assault</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\Assault\HumanGruntBaseOfFireCoverFire.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\Assault</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\Assault\HumanGruntBaseOfFireRelocate.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\Assault</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\FriendlyDeath\FriendlyDeathApproachSuspectedSource.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\FriendlyDeath</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\FriendlyDeath\FriendlyDeathGetIntoCover.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\FriendlyDeath</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\FriendlyDeath\FriendlyDeathInvestigateDeadBody.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\FriendlyDeath</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\FriendlyDeath\FriendlyDeathSearchForSource.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\FriendlyDeath</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\FriendlyDeath\FriendlyDeathSupport.lua">
+      <Filter>Scripts\AI\Behaviors\NewHumans\HumanGrunt\Coordination\FriendlyDeath</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Prototype.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Camper\CamperAttack.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Camper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Camper\CamperHide.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Camper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Camper\CamperIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Camper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Camper\CamperSeek.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Camper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover2\Cover2Attack.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover2</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover2\Cover2AttackGroup.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover2</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover2\Cover2AvoidExplosives.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover2</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover2\Cover2AvoidTank.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover2</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover2\Cover2AvoidVehicle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover2</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover2\Cover2CallReinforcements.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover2</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover2\Cover2Hide.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover2</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover2\Cover2Idle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover2</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover2\Cover2Interested.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover2</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover2\Cover2Panic.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover2</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover2\Cover2Reload.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover2</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover2\Cover2RPGAttack.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover2</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover2\Cover2Search.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover2</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover2\Cover2Seek.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover2</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover2\Cover2Threatened.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover2</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover2\Cover2ThreatenedStandby.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover2</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover3\Cover3Attack.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover3</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover3\Cover3AvoidExplosives.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover3</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover3\Cover3Fallen.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover3</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover3\Cover3ForcedAction.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover3</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover3\Cover3Idle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover3</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover3\Cover3Interested.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover3</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover3\Cover3InVehicle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover3</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Cover3\Cover3Seek.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Cover3</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\CoverUser\CoverUserAttack.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\CoverUser</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\CoverUser\CoverUserAttackFromCover.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\CoverUser</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\CoverUser\CoverUserAttackGroup.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\CoverUser</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\CoverUser\CoverUserAvoidExplosives.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\CoverUser</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\CoverUser\CoverUserAvoidTank.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\CoverUser</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\CoverUser\CoverUserAvoidVehicle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\CoverUser</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\CoverUser\CoverUserCallReinforcements.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\CoverUser</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\CoverUser\CoverUserHide.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\CoverUser</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\CoverUser\CoverUserIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\CoverUser</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\CoverUser\CoverUserInterested.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\CoverUser</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\CoverUser\CoverUserPanic.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\CoverUser</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\CoverUser\CoverUserReload.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\CoverUser</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\CoverUser\CoverUserRPGAttack.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\CoverUser</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\CoverUser\CoverUserSearch.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\CoverUser</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\CoverUser\CoverUserSeek.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\CoverUser</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\CoverUser\CoverUserThreatened.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\CoverUser</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\CoverUser\CoverUserThreatenedStandby.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\CoverUser</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\demo\SuperDumbIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\demo</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\demo\TestIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\demo</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\demo\TestIdle2.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\demo</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\demo\TestIdle3.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\demo</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Drone\DroneApproach.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Drone</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Drone\DroneBase.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Drone</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Drone\DroneConfused.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Drone</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Drone\DroneIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Drone</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\FollowerNPC\FollowerNPCAttack.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\FollowerNPC</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\FollowerNPC\FollowerNPCIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\FollowerNPC</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\FriendlyNPC\FriendlyNPCAttack.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\FriendlyNPC</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\FriendlyNPC\FriendlyNPCIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\FriendlyNPC</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Harvester\HarvesterAfraid.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Harvester</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Harvester\HarvesterFull.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Harvester</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Harvester\HarvesterIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Harvester</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Harvester\HarvesterSwarm.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Harvester</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\HumanBase\HBaseFakeAlerted.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\HumanBase</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\HumanBase\HBaseIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\HumanBase</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\HumanBase\HBaseStaticShooter.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\HumanBase</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\HumanBase\HBaseTranquilized.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\HumanBase</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Player\PlayerAttack.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Player</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Player\PlayerIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Player</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SHARED\Combat\CheckDead.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\Combat</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SHARED\Combat\FastKill.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\Combat</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SHARED\Combat\UseMounted.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\Combat</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SHARED\Combat\UseMountedIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\Combat</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SHARED\Combat\UseMountedTranquilized.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\Combat</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SHARED\InVehicle\EnteringVehicle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\InVehicle</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SHARED\InVehicle\InVehicle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\InVehicle</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SHARED\InVehicle\InVehicleAlerted.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\InVehicle</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SHARED\InVehicle\InVehicleChangeSeat.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\InVehicle</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SHARED\InVehicle\InVehicleControlled.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\InVehicle</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SHARED\InVehicle\InVehicleControlledGunner.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\InVehicle</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SHARED\InVehicle\InVehicleGunner.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\InVehicle</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SHARED\InVehicle\InVehicleTranquilized.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\InVehicle</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SHARED\Jobs\Job_StandIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\Jobs</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SHARED\Other\Dialog.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\Other</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SHARED\Other\Dumb.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SHARED\Other</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Sneaker\SneakerAttack.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Sneaker</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Sneaker\SneakerHide.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Sneaker</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Sneaker\SneakerIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Sneaker</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Sneaker\SneakerSeek.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Sneaker</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Spotter\SpotterCharge.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Spotter</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Spotter\SpotterEMP.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Spotter</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Spotter\SpotterFlee.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Spotter</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Spotter\SpotterIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Spotter</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Spotter\SpotterInvestigate.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Spotter</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Spotter\SpotterInvestigateCloak.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Spotter</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Spotter\SpotterLocate.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Spotter</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Spotter\SpotterScan.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Spotter</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Spotter\SpotterScanCloak.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Spotter</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Suit\SuitAttack.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Suit</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Suit\SuitHide.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Suit</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Suit\SuitIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Suit</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Suit\SuitReload.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Suit</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Suit\SuitStealth.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Suit</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\Suit\SuitThreatened.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\Suit</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SuitBoss\SuitBossAttack.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SuitBoss</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SuitBoss\SuitBossIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SuitBoss</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SuitBoss\SuitBossP1.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SuitBoss</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SuitBoss\SuitBossP1b.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SuitBoss</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SuitBoss\SuitBossP2.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SuitBoss</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SuitBoss\SuitBossP3.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SuitBoss</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SuitHurricane\SuitHurricaneAttack.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SuitHurricane</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SuitHurricane\SuitHurricaneIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SuitHurricane</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SuitHurricane\SuitHurricaneThreatened.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SuitHurricane</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SuitSniper\SuitSniperAttack.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SuitSniper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SuitSniper\SuitSniperIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SuitSniper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\SuitSniper\SuitSniperThreatened.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\SuitSniper</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\TeamLeaders\LeaderIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\TeamLeaders</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\WatchTowerGuard\WatchTowerGuardAlerted.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\WatchTowerGuard</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\WatchTowerGuard\WatchTowerGuardCombat.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\WatchTowerGuard</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\Personalities\WatchTowerGuard\WatchTowerGuardIdle.lua">
+      <Filter>Scripts\AI\Behaviors\Personalities\WatchTowerGuard</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\VehicleAct.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\VehicleGoto.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\VehicleIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\AAA\AAAIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\AAA</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\APC\APCIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\APC</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\BOAT\BoatIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\BOAT</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\CAR\CarAlerted.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\CAR</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\CAR\CarGoto.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\CAR</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\CAR\CarIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\CAR</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\CAR\CarSkid.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\CAR</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\HELIAGGRESSIVE\HeliAggressiveIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\HELIAGGRESSIVE</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\HELICOPTER\HeliAttack.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\HELICOPTER</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\HELICOPTER\HeliBase.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\HELICOPTER</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\HELICOPTER\HELIDEFAULT.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\HELICOPTER</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\HELICOPTER\HeliEmergencyLanding.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\HELICOPTER</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\HELICOPTER\HeliFly.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\HELICOPTER</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\HELICOPTER\HeliGoto.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\HELICOPTER</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\HELICOPTER\HeliHoverAttack2.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\HELICOPTER</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\HELICOPTER\HeliHoverAttack3.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\HELICOPTER</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\HELICOPTER\HeliIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\HELICOPTER</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\HELICOPTER\HeliIgnorant.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\HELICOPTER</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\HELICOPTER\HeliLanding.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\HELICOPTER</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\HELICOPTER\HeliPatrol.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\HELICOPTER</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\HELICOPTER\HeliReinforcement.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\HELICOPTER</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\HELICOPTER\HeliSmoothGoto.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\HELICOPTER</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\HELICOPTER\HeliUnIgnorant.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\HELICOPTER</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\PATROLBOAT\PatrolBoatIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\PATROLBOAT</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\TANK\TankAlert.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANK</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\TANK\TankAttack.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANK</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\TANK\TANKDEFAULT.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANK</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\TANK\TankEmergencyExit.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANK</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\TANK\TankGoto.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANK</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\TANK\TankIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANK</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\TANK\TankMove.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANK</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\TANKCLOSE\TankCloseAttack.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANKCLOSE</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\TANKCLOSE\TankCloseGoto.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANKCLOSE</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\TANKCLOSE\TankCloseGotoPath.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANKCLOSE</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\TANKCLOSE\TankCloseIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANKCLOSE</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\TANKCLOSE\TankCloseRunAway.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANKCLOSE</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\TANKCLOSE\TankCloseSwitchPath.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANKCLOSE</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\TANKFIXED\TankFixedGoto.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANKFIXED</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\TANKFIXED\TankFixedIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\TANKFIXED</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\VTOL\VtolAttack.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\VTOL</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\VTOL\VtolEmergencyLanding.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\VTOL</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\VTOL\VtolFly.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\VTOL</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\VTOL\VtolGoto.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\VTOL</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\VTOL\VtolIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\VTOL</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\VTOL\VtolIgnorant.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\VTOL</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\VTOL\VtolLanding.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\VTOL</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\VTOL\VtolReinforcement.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\VTOL</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\VTOL\VtolSmoothGoto.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\VTOL</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\VTOL\VtolUnIgnorant.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\VTOL</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Behaviors\VEHICLES\WARRIOR\WarriorIdle.lua">
+      <Filter>Scripts\AI\Behaviors\VEHICLES\WARRIOR</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\AICharacter.lua">
+      <Filter>Scripts\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\DEFAULT.lua">
+      <Filter>Scripts\AI\Characters</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Aliens\GuardNeue.lua">
+      <Filter>Scripts\AI\Characters\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Aliens\Hunter.lua">
+      <Filter>Scripts\AI\Characters\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Aliens\Scout.lua">
+      <Filter>Scripts\AI\Characters\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Aliens\ScoutMOAC.lua">
+      <Filter>Scripts\AI\Characters\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Aliens\Trooper.lua">
+      <Filter>Scripts\AI\Characters\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Aliens\TrooperLeader.lua">
+      <Filter>Scripts\AI\Characters\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Aliens\Warrior.lua">
+      <Filter>Scripts\AI\Characters\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\NewAliens\AlienGruntCharacter.lua">
+      <Filter>Scripts\AI\Characters\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\NewAliens\AlienHeavyCharacter.lua">
+      <Filter>Scripts\AI\Characters\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\NewAliens\AlienPingerCharacter.lua">
+      <Filter>Scripts\AI\Characters\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\NewAliens\AlienStalkerCharacter.lua">
+      <Filter>Scripts\AI\Characters\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\NewAliens\AlienTickCharacter.lua">
+      <Filter>Scripts\AI\Characters\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\NewHumans\HumanGruntCharacter.lua">
+      <Filter>Scripts\AI\Characters\NewHumans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Personalities\Camper.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Personalities\Cover2.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Personalities\Cover3.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Personalities\CoverUser.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Personalities\Demo.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Personalities\Drone.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Personalities\FollowerNPC.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Personalities\FriendlyNPC.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Personalities\Harvester.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Personalities\Leader.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Personalities\Player.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Personalities\Sneaker.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Personalities\Spotter.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Personalities\Suit.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Personalities\SuitBoss.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Personalities\SuitHurricane.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Personalities\SuitSniper.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Personalities\SuperDumb.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\Personalities\WatchTowerGuard.lua">
+      <Filter>Scripts\AI\Characters\Personalities</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\VEHICLES\Aaa.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\VEHICLES\Apc.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\VEHICLES\Boat.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\VEHICLES\Car.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\VEHICLES\Heli.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\VEHICLES\HeliAggressive.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\VEHICLES\PatrolBoat.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\VEHICLES\Tank.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\VEHICLES\TankClose.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\VEHICLES\TankFixed.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\VEHICLES\Vtol.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Characters\VEHICLES\Warrior.lua">
+      <Filter>Scripts\AI\Characters\VEHICLES</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Formations\FormationManager.lua">
+      <Filter>Scripts\AI\Formations</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\GoalPipes\GoalPipesAlienTick.xml">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\GoalPipes\GoalPipesCoordination.xml">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\GoalPipes\GoalPipesShared.xml">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\GoalPipes\PipeManager.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\GoalPipes\PipeManager2.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\GoalPipes\PipeManagerAlien.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\GoalPipes\PipeManagerCoordination.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\GoalPipes\PipeManagerCover2.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\GoalPipes\PipeManagerCoverUser.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\GoalPipes\PipeManagerGrunt.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\GoalPipes\PipeManagerHeavy.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\GoalPipes\PipeManagerHuman.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\GoalPipes\PipeManagerOther.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\GoalPipes\PipeManagerPinger.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\GoalPipes\PipeManagerShared.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\GoalPipes\PipeManagerSpotter.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\GoalPipes\PipeManagerStalker.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\GoalPipes\PipeManagerVehicle.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\GoalPipes\PMReusable.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\GoalPipes\PMSingle.lua">
+      <Filter>Scripts\AI\GoalPipes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Logic\AI_Utils.lua">
+      <Filter>Scripts\AI\Logic</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Logic\BlackBoard.lua">
+      <Filter>Scripts\AI\Logic</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Logic\ReadabilityControl.lua">
+      <Filter>Scripts\AI\Logic</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Packs\Animation\Alien.lua">
+      <Filter>Scripts\AI\Packs\Animation</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Packs\Animation\Basic.lua">
+      <Filter>Scripts\AI\Packs\Animation</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Packs\Animation\Leader.lua">
+      <Filter>Scripts\AI\Packs\Animation</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Packs\Animation\PACKS.lua">
+      <Filter>Scripts\AI\Packs\Animation</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\Packs\Animation\Trooper.lua">
+      <Filter>Scripts\AI\Packs\Animation</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\TPS\AlienGruntQueries.lua">
+      <Filter>Scripts\AI\TPS</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\TPS\AlienTickQueries.lua">
+      <Filter>Scripts\AI\TPS</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\TPS\HarvesterQueries.lua">
+      <Filter>Scripts\AI\TPS</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\TPS\HeavyQueries.lua">
+      <Filter>Scripts\AI\TPS</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\TPS\HumanGruntQueries.lua">
+      <Filter>Scripts\AI\TPS</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\TPS\PingerQueries.lua">
+      <Filter>Scripts\AI\TPS</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\TPS\SharedQueries.lua">
+      <Filter>Scripts\AI\TPS</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\TPS\SpotterQueries.lua">
+      <Filter>Scripts\AI\TPS</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\AI\TPS\StalkerQueries.lua">
+      <Filter>Scripts\AI\TPS</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\Globals.xml">
+      <Filter>Scripts\BehaviorTree</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\Tactics.xml">
+      <Filter>Scripts\BehaviorTree</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\ActivationConditions\AlienGrunt.xml">
+      <Filter>Scripts\BehaviorTree\ActivationConditions</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\ActivationConditions\AlienHeavy.xml">
+      <Filter>Scripts\BehaviorTree\ActivationConditions</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\ActivationConditions\AlienPinger.xml">
+      <Filter>Scripts\BehaviorTree\ActivationConditions</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\ActivationConditions\AlienStalker.xml">
+      <Filter>Scripts\BehaviorTree\ActivationConditions</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\ActivationConditions\Cover3.xml">
+      <Filter>Scripts\BehaviorTree\ActivationConditions</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\ActivationConditions\Drone.xml">
+      <Filter>Scripts\BehaviorTree\ActivationConditions</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\ActivationConditions\Harvester.xml">
+      <Filter>Scripts\BehaviorTree\ActivationConditions</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\ActivationConditions\HumanGrunt.xml">
+      <Filter>Scripts\BehaviorTree\ActivationConditions</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\ActivationConditions\Spotter.xml">
+      <Filter>Scripts\BehaviorTree\ActivationConditions</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\Profiles\AlienGrunt.xml">
+      <Filter>Scripts\BehaviorTree\Profiles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\Profiles\AlienHeavy.xml">
+      <Filter>Scripts\BehaviorTree\Profiles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\Profiles\AlienPinger.xml">
+      <Filter>Scripts\BehaviorTree\Profiles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\Profiles\AlienStalker.xml">
+      <Filter>Scripts\BehaviorTree\Profiles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\Profiles\Cover3.xml">
+      <Filter>Scripts\BehaviorTree\Profiles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\Profiles\Drone.xml">
+      <Filter>Scripts\BehaviorTree\Profiles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\Profiles\Harvester.xml">
+      <Filter>Scripts\BehaviorTree\Profiles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\Profiles\HumanGrunt.xml">
+      <Filter>Scripts\BehaviorTree\Profiles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\Profiles\Spotter.xml">
+      <Filter>Scripts\BehaviorTree\Profiles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\Trees\AlienGrunt.xml">
+      <Filter>Scripts\BehaviorTree\Trees</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\Trees\AlienHeavy.xml">
+      <Filter>Scripts\BehaviorTree\Trees</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\Trees\AlienPinger.xml">
+      <Filter>Scripts\BehaviorTree\Trees</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\Trees\AlienStalker.xml">
+      <Filter>Scripts\BehaviorTree\Trees</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\Trees\Cover3.xml">
+      <Filter>Scripts\BehaviorTree\Trees</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\Trees\Drone.xml">
+      <Filter>Scripts\BehaviorTree\Trees</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\Trees\Harvester.xml">
+      <Filter>Scripts\BehaviorTree\Trees</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\Trees\HumanGrunt.xml">
+      <Filter>Scripts\BehaviorTree\Trees</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\BehaviorTree\Trees\Spotter.xml">
+      <Filter>Scripts\BehaviorTree\Trees</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\actor\AlienPlayer.lua">
+      <Filter>Scripts\Entities\actor</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\actor\BasicActor.lua">
+      <Filter>Scripts\Entities\actor</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\actor\BasicAlien.lua">
+      <Filter>Scripts\Entities\actor</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\actor\Hologram.lua">
+      <Filter>Scripts\Entities\actor</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\actor\player.lua">
+      <Filter>Scripts\Entities\actor</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\actor\spectator.lua">
+      <Filter>Scripts\Entities\actor</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\actor\Parameters\Hologram_Params.xml">
+      <Filter>Scripts\Entities\actor\Parameters</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\actor\Parameters\Player_Params.xml">
+      <Filter>Scripts\Entities\actor\Parameters</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\AIAlertness.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\AIAnchor.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\AIReinforcementSpot.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\AISpawner.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\AITerritory.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\AIWave.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Civilian.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Civilian_x.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\DamageTestEnt.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Drone_x.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\DummyPlayer.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Grunt.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Grunt_x.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\SmartObject.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\SmartObjectCondition.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\TagPoint.lua">
+      <Filter>Scripts\Entities\AI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Aliens\Alien.lua">
+      <Filter>Scripts\Entities\AI\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Aliens\Alien_x.lua">
+      <Filter>Scripts\Entities\AI\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Aliens\Coordinator.lua">
+      <Filter>Scripts\Entities\AI\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Aliens\Coordinator_x.lua">
+      <Filter>Scripts\Entities\AI\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Aliens\Hunter.lua">
+      <Filter>Scripts\Entities\AI\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Aliens\Hunter_x.lua">
+      <Filter>Scripts\Entities\AI\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Aliens\Observer.lua">
+      <Filter>Scripts\Entities\AI\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Aliens\Observer_x.lua">
+      <Filter>Scripts\Entities\AI\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Aliens\Scout.lua">
+      <Filter>Scripts\Entities\AI\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Aliens\Scout_x.lua">
+      <Filter>Scripts\Entities\AI\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Aliens\Trooper.lua">
+      <Filter>Scripts\Entities\AI\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Aliens\Trooper_x.lua">
+      <Filter>Scripts\Entities\AI\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Aliens\Warrior.lua">
+      <Filter>Scripts\Entities\AI\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Misc\Shark.lua">
+      <Filter>Scripts\Entities\AI\Misc</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Misc\Shark_x.lua">
+      <Filter>Scripts\Entities\AI\Misc</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\NewAliens\AlienBase.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\NewAliens\AlienGrunt.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\NewAliens\AlienGrunt_x.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\NewAliens\AlienHeavy.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\NewAliens\AlienHeavy_x.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\NewAliens\AlienPinger.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\NewAliens\AlienPinger_x.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\NewAliens\AlienStalker.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\NewAliens\AlienStalker_x.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\NewAliens\AlienTick.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\NewAliens\AlienTick_x.lua">
+      <Filter>Scripts\Entities\AI\NewAliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\NewHumans\HumanBase.lua">
+      <Filter>Scripts\Entities\AI\NewHumans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\NewHumans\HumanGrunt.lua">
+      <Filter>Scripts\Entities\AI\NewHumans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\NewHumans\HumanGrunt_x.lua">
+      <Filter>Scripts\Entities\AI\NewHumans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Prototype\Harvester.lua">
+      <Filter>Scripts\Entities\AI\Prototype</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Prototype\Harvester_x.lua">
+      <Filter>Scripts\Entities\AI\Prototype</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Prototype\Spotter.lua">
+      <Filter>Scripts\Entities\AI\Prototype</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Prototype\Spotter_x.lua">
+      <Filter>Scripts\Entities\AI\Prototype</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Shared\AIBase.lua">
+      <Filter>Scripts\Entities\AI\Shared</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Shared\BasicAI.lua">
+      <Filter>Scripts\Entities\AI\Shared</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Shared\BasicAIEvent.lua">
+      <Filter>Scripts\Entities\AI\Shared</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AI\Shared\BasicAITable.lua">
+      <Filter>Scripts\Entities\AI\Shared</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AISpawners\SpawnAlien.lua">
+      <Filter>Scripts\Entities\AISpawners</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AISpawners\SpawnCivilian.lua">
+      <Filter>Scripts\Entities\AISpawners</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AISpawners\SpawnCoordinator.lua">
+      <Filter>Scripts\Entities\AISpawners</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AISpawners\SpawnGrunt.lua">
+      <Filter>Scripts\Entities\AISpawners</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AISpawners\SpawnHunter.lua">
+      <Filter>Scripts\Entities\AISpawners</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AISpawners\SpawnObserver.lua">
+      <Filter>Scripts\Entities\AISpawners</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AISpawners\SpawnScout.lua">
+      <Filter>Scripts\Entities\AISpawners</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\AISpawners\SpawnTrooper.lua">
+      <Filter>Scripts\Entities\AISpawners</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Boids\Birds.lua">
+      <Filter>Scripts\Entities\Boids</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Boids\Boid.lua">
+      <Filter>Scripts\Entities\Boids</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Boids\Bugs.lua">
+      <Filter>Scripts\Entities\Boids</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Boids\Chickens.lua">
+      <Filter>Scripts\Entities\Boids</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Boids\Crabs.lua">
+      <Filter>Scripts\Entities\Boids</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Boids\Fish.lua">
+      <Filter>Scripts\Entities\Boids</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Boids\Frogs.lua">
+      <Filter>Scripts\Entities\Boids</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Boids\Plover.lua">
+      <Filter>Scripts\Entities\Boids</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Boids\Turtles.lua">
+      <Filter>Scripts\Entities\Boids</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\ContextualNavigation\GrabableLedge.lua">
+      <Filter>Scripts\Entities\ContextualNavigation</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Default\GeomEntity.lua">
+      <Filter>Scripts\Entities\Default</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Default\RopeEntity.lua">
+      <Filter>Scripts\Entities\Default</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Doors\AdvancedDoor.lua">
+      <Filter>Scripts\Entities\Doors</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Doors\AnimDoor.lua">
+      <Filter>Scripts\Entities\Doors</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Doors\AutomaticDoor1Piece.lua">
+      <Filter>Scripts\Entities\Doors</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Doors\Door.lua">
+      <Filter>Scripts\Entities\Doors</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Elevators\Elevator.lua">
+      <Filter>Scripts\Entities\Elevators</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Elevators\ElevatorSwitch.lua">
+      <Filter>Scripts\Entities\Elevators</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Environment\AlienMine.lua">
+      <Filter>Scripts\Entities\Environment</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Environment\Shake.lua">
+      <Filter>Scripts\Entities\Environment</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Environment\Tornado.lua">
+      <Filter>Scripts\Entities\Environment</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\HUD\HUD_Object.lua">
+      <Filter>Scripts\Entities\HUD</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\AmmoCrate.lua">
+      <Filter>Scripts\Entities\Items</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Explosive.lua">
+      <Filter>Scripts\Entities\Items</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Item.lua">
+      <Filter>Scripts\Entities\Items</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\ItemSystemMath.lua">
+      <Filter>Scripts\Entities\Items</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Accessories\Detonator.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Accessories\DrillerAttachment.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Accessories\GrenadeLauncher.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Accessories\Reflex.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Accessories\SDMHologram.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Accessories\Silencer.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Accessories\SilencerPistol.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Accessories\SniperScope.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Accessories</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Aliens\alienassaultbullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Aliens\alienminigunbullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Aliens\alienmortar.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Aliens\AlienNailGrenade.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Aliens\clusterbomb.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Aliens\hurricanealienbullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Aliens\pinger_Rocket.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Aliens\ShadowSniperBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Aliens\Stalker_ShotgunShell.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Aliens\turretbullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\50bullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\Bullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\C4Explosive.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\ExplosiveGrenade.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\Flashbang.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\GaussBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\GrenadeLauncherGrenade.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\HeavyBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\HMGBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\Hologram.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\HPistolBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\HurricaneBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\ImpulseBeamProjectile.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\JavelinMissile.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\KvoltBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\LTagGrenade.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\MikeBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\Rocket.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\ScarBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\ShotgunShell.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\SMGBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\SmokeGrenade.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\SniperBullet.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\swarmermissile.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\TunnelingGrenade.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Humans\VolatileSpike.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Perks\Chaff.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Perks</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Perks\CriticalEMP.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Perks</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Perks\EMPSatStrike.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Perks</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Perks\SatStrike.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Perks</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Perks\SelfDestructPerk.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Perks</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Perks\SmokeBlast.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Perks</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Perks\StampPerk.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Perks</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Vehicles\APCCannon_ammo.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Ammo\Vehicles\Vehicle_SmokeGrenade.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Ammo\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Gamemodes\BTBBomb.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Gamemodes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Gamemodes\Dogtag.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Gamemodes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Gamemodes\ExtractionGun.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Gamemodes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Binoculars.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Aliens\AlienTurret.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Aliens\attackship_clusterbomb.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Aliens\FY71alien.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Grunt_NailGrenadeLauncher.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Heavy_minigun.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Heavy_mortar.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Pinger_Hurricane.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Pinger_RocketLauncher.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Pinger_SonicWeapon.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Aliens\Stalker_Shotgun.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Aliens</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Debug\DebugGun.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Debug</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Debug\FelineSilencer.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Debug</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Debug\HammerSilencer.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Debug</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Debug\NovaSilencer.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Debug</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Debug\SCARAudio.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Debug</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\AGL.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\AIGrenades.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\AutoTurret.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\AY69.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\C4.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\DSG1.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\Feline.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\FlashBangGrenades.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\FragGrenades.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\Gauss.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\Grendel.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\Hammer.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\HMG.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\Jackal.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\JAW.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\K-Volt.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\LTAG.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\Marshall.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\mike.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\Mk60.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\Nova.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\PickAndThrowWeapon.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\Revolver.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\SCAR.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\SCARAB.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\SmokeGrenades.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Humans\swarmer.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Humans</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Vehicles\APCCannon.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Vehicles\APCRocketLauncher.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Vehicles\HeliCannon.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Vehicles\Vehicle_Smoke.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Vehicles\VehicleAGL.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Items\Crysis2\Weapons\Vehicles\VehicleHMG.xml">
+      <Filter>Scripts\Entities\Items\Crysis2\Weapons\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Lights\DestroyableLight.lua">
+      <Filter>Scripts\Entities\Lights</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Lights\IndirectLight.lua">
+      <Filter>Scripts\Entities\Lights</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Lights\Light.lua">
+      <Filter>Scripts\Entities\Lights</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Lights\RigidBodyLight.lua">
+      <Filter>Scripts\Entities\Lights</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Lights\SimpleIndirectLight.lua">
+      <Filter>Scripts\Entities\Lights</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Lights\SimpleLight.lua">
+      <Filter>Scripts\Entities\Lights</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\AlienEnergyPoint.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\AlienEnergyPointPSL.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\AssaultArmoury.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\AssaultIntel.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\BTBBomb.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\BTBBombBase.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\BTBBombSite.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\BuyZone.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\CrashSiteLocation.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\CTFBase.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\CTFFlag.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\ExtractionPoint.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\ExtractionWeaponSpawn.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\Factory.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\Flag.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\ForbiddenArea.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\HelicopterLandingPad.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\HQ.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\Objective.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\PayloadBank.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\PayloadPickup.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\PayloadPickupPoint.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\Perimeter.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\PSLBase.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\PSLCapturePoint.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\RaceCheckpoint.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\SpawnGroup.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\SpectatorCCTVPoint.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\SpectatorPoint.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\TeamRandomSoundVolume.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\TeamSoundSpot.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Multiplayer\TimeBonusLocation.lua">
+      <Filter>Scripts\Entities\Multiplayer</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\NanoSuit\nanosuit.xml">
+      <Filter>Scripts\Entities\NanoSuit</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\AlienDropPod.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\BreakableObject.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\CameraShake.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\CameraSource.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\CameraTarget.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\CharacterAttachHelper.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\Checkpoint.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\CloneFactory.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\Comment.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\CoopCheckpoint.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\DecalPlacer.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\Fan.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\Hazard.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\InteractiveEntity.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\Mine.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\MissionObjective.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\NanoTool_HelperEntity.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\NanoVisionHelper.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\NWEntityLightning.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\PingerPoint.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\PlayerModelChanger.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\PrecacheCamera.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\RaisingWater.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\RigidBody.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\ShootingTarget.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\SoundSupressor.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\SpawnPoint.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\SpotterScannable.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\Switch.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\TacticalEntity.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\WaterKillEvent.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Others\Wind.lua">
+      <Filter>Scripts\Entities\Others</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Particle\ParticleEffect.lua">
+      <Filter>Scripts\Entities\Particle</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Physics\AnimObject.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Physics\AreaBezierVolume.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Physics\BasicEntity.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Physics\BreakableObject.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Physics\Breakage.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Physics\Cloth.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Physics\Constraint.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Physics\DeadBody.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Physics\DestroyableObject.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Physics\Explosion.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Physics\GravityBox.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Physics\GravitySphere.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Physics\GravityStream.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Physics\GravityStreamCap.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Physics\GravityValve.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Physics\PressurizedObject.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Physics\RigidBodyEx.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Physics\rope.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Physics\WindArea.lua">
+      <Filter>Scripts\Entities\Physics</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\PlayerInteractive\InteractiveObjectEx.lua">
+      <Filter>Scripts\Entities\PlayerInteractive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Render\Cloud.lua">
+      <Filter>Scripts\Entities\Render</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Render\Flash.lua">
+      <Filter>Scripts\Entities\Render</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Render\Fog.lua">
+      <Filter>Scripts\Entities\Render</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Render\FogVolume.lua">
+      <Filter>Scripts\Entities\Render</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Render\Lightning.lua">
+      <Filter>Scripts\Entities\Render</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Render\PrismObject.lua">
+      <Filter>Scripts\Entities\Render</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Render\ViewDist.lua">
+      <Filter>Scripts\Entities\Render</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Render\VolumeObject.lua">
+      <Filter>Scripts\Entities\Render</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Sound\AmbientVolume.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Sound\Dialog.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Sound\MissionHint.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Sound\MusicEndTheme.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Sound\MusicLogicTrigger.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Sound\MusicMoodSelector.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Sound\MusicPlayPattern.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Sound\MusicStinger.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Sound\MusicThemeSelector.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Sound\RandomAmbientSound.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Sound\RandomAmbientSoundPreset.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Sound\RandomSoundVolume.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Sound\ReverbVolume.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Sound\SoundEventSpot.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Sound\SoundExclusive.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Sound\SoundExclusivePreset.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Sound\SoundMoodVolume.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Sound\SoundSpot.lua">
+      <Filter>Scripts\Entities\Sound</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Triggers\AICheckInBox.lua">
+      <Filter>Scripts\Entities\Triggers</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Triggers\AreaTrigger.lua">
+      <Filter>Scripts\Entities\Triggers</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Triggers\CinematicTrigger.lua">
+      <Filter>Scripts\Entities\Triggers</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Triggers\DelayTrigger.lua">
+      <Filter>Scripts\Entities\Triggers</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Triggers\MultipleTrigger.lua">
+      <Filter>Scripts\Entities\Triggers</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Triggers\ProximityTrigger.lua">
+      <Filter>Scripts\Entities\Triggers</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\def_vehicle.xml">
+      <Filter>Scripts\Entities\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\veed_defaults.xml">
+      <Filter>Scripts\Entities\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\VehicleBase.lua">
+      <Filter>Scripts\Entities\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\VehicleBaseAI.lua">
+      <Filter>Scripts\Entities\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\VehiclePartDetached.lua">
+      <Filter>Scripts\Entities\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\VehiclePool.lua">
+      <Filter>Scripts\Entities\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\VehicleSeat.lua">
+      <Filter>Scripts\Entities\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\VehicleSystem.lua">
+      <Filter>Scripts\Entities\Vehicles</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\DamagesTemplates\def_vehicledamages.xml">
+      <Filter>Scripts\Entities\Vehicles\DamagesTemplates</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\DamagesTemplates\DefaultVehicleDamages.xml">
+      <Filter>Scripts\Entities\Vehicles\DamagesTemplates</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\ArmouredCar.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\Blackops_apc.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\blackopshelicopter.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\blackopshelitransport.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\Civ_car1.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\hmmwv_nextgen.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\icv.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\tourist_bus.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\US_tank.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\US_transportVTOL.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\US_vtol.lua">
+      <Filter>Scripts\Entities\Vehicles\Implementations</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\Xml\ArmouredCar.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\Xml\Blackops_apc.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\Xml\blackopshelicopter.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\Xml\blackopshelitransport.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\Xml\civ_boat.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\Xml\civ_car.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\Xml\Civ_car1.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\Xml\DefaultVehicle.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\Xml\hmmwv_nextgen.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\Xml\icv.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\Xml\nypd_car.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\Xml\QuadBike.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\Xml\taxi.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\Xml\tourist_bus.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\Xml\US_tank.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\Xml\US_vtol.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Implementations\Xml\VehicleProp.xml">
+      <Filter>Scripts\Entities\Vehicles\Implementations\Xml</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Lights\def_lights.xml">
+      <Filter>Scripts\Entities\Vehicles\Lights</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\Vehicles\Lights\DefaultVehicleLights.xml">
+      <Filter>Scripts\Entities\Vehicles\Lights</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\ZeroG\GravitySphere.lua">
+      <Filter>Scripts\Entities\ZeroG</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\AICrate.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\AITrigger.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\AnimObject.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\AreaMine.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\AutomaticElevator.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\BFly.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\BoatTrampolineTrigger.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\CameraFocus.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\CameraTargetPoint.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\chain.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\cloth.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\DamageArea.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\fan.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\fan2.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\FlagEntity.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\FrogMine.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\GameEvent.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\Grasshopper.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\HeliStatic.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\ImpulseTrigger.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\ParticleSpray.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\PlaceableExplo.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\PlaceableGeneric.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\ProximityDamage.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\ProximityKeyTrigger.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\ProximityMine.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\pusher.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\ShootTarget.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\SmartProximityTrigger.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\Storm.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\SwingingObject.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\SwivilChair.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\TV.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\VisibilityTrigger.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\Watch.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Entities\_Archive\Waypoint.lua">
+      <Filter>Scripts\Entities\_Archive</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Expressions\CombatRandomExpressions.lua">
+      <Filter>Scripts\Expressions</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Expressions\DeadRandomExpressions.lua">
+      <Filter>Scripts\Expressions</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Expressions\DefaultRandomExpressions.lua">
+      <Filter>Scripts\Expressions</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Expressions\NoRandomExpressions.lua">
+      <Filter>Scripts\Expressions</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Expressions\SearchRandomExpressions.lua">
+      <Filter>Scripts\Expressions</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\FeatureTests\CrashSiteTests.xml">
+      <Filter>Scripts\FeatureTests</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\FeatureTests\FeatureTests.xml">
+      <Filter>Scripts\FeatureTests</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\FeatureTests\FrontEndTests.xml">
+      <Filter>Scripts\FeatureTests</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\FeatureTests\KillCamTests.xml">
+      <Filter>Scripts\FeatureTests</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\FeatureTests\TwoPlayers.xml">
+      <Filter>Scripts\FeatureTests</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\FlowNodes\CameraShake.lua">
+      <Filter>Scripts\FlowNodes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\FlowNodes\ScriptCommand.lua">
+      <Filter>Scripts\FlowNodes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\FlowNodes\SpawnParticleEffect.lua">
+      <Filter>Scripts\FlowNodes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\FlowNodes\TestScripted.lua">
+      <Filter>Scripts\FlowNodes</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\FrontEnd\CW2FrontEnd.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\FrontEnd\CW2IngameFrontEnd.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\FrontEnd\CW2Loading.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\FrontEnd\CW2Loading_ps3.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\FrontEnd\FrontEnd.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\FrontEnd\IngameFrontEnd.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\FrontEnd\Loading.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\FrontEnd\Loading_ps3.xml">
+      <Filter>Scripts\FrontEnd</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\AllOrNothing.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\AllOrNothing.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\Assault.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\Assault.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\BattleDust.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\BombTheBase.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\BombTheBase.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\CaptureTheFlag.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\CaptureTheFlag.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\Coop.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\Countdown.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\Countdown.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\CrashSite.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\CrashSite.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\EquipmentLoadoutItems.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\EquipmentLoadoutPackages.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\Extraction.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\Extraction.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\GameModes.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\GameRulesUtils.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\HitDeathReactions.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\HitDeathReactions_Defs.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\InstantAction.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\InstantAction.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\InstantAction_old.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\InstantActionLoadout.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\InstantActionLoadout_old.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\LevelNames.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\MPDamageTable.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\Payload.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\PowerStruggleLite.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\PowerStruggleLite.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\PowerStruggleLiteAlert.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\PowerStruggleLiteUtils.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\Race.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\SinglePlayer.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\SinglePlayer.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\TeamAction.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\TeamInstantAction.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\TeamInstantAction.xml">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\GameRules\TeamInstantAction_old.lua">
+      <Filter>Scripts\GameRules</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\HUD\HUDObjectFileList.xml">
+      <Filter>Scripts\HUD</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\HUD\HUDObjects_mp.xml">
+      <Filter>Scripts\HUD</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\HUD\HUDObjects_services.xml">
+      <Filter>Scripts\HUD</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\HUD\HUDObjects_sp.xml">
+      <Filter>Scripts\HUD</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\HUD\HUDStateDef_mp.xml">
+      <Filter>Scripts\HUD</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\HUD\HUDStateDef_sp.xml">
+      <Filter>Scripts\HUD</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\HUD\HUDStateFileList.xml">
+      <Filter>Scripts\HUD</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Network\CompressionPolicy.xml">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Network\cvars.txt">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Network\EntityScheduler.xml">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Network\Protect.xml">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Network\Scheduler.xml">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Network\server_cvars.txt">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Network\StatsConfig.xml">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Network\StatsConfig_BETA.xml">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Network\wrld.xml">
+      <Filter>Scripts\Network</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\old\Crosshairs.lua">
+      <Filter>Scripts\old</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\old\UI\NewWeaponUI.lua">
+      <Filter>Scripts\old\UI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\PerkInfo\PerkInfo.xml">
+      <Filter>Scripts\PerkInfo</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\PerkInfo\ScoreRewards.xml">
+      <Filter>Scripts\PerkInfo</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Progression\EPDLevels.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Progression\EPDRanks.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Progression\Events.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Progression\Levels.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Progression\Ranks.xml">
+      <Filter>Scripts\Progression</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Sounds\BattlechatterData.xml">
+      <Filter>Scripts\Sounds</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Sounds\cw2_Annoucements.xml">
+      <Filter>Scripts\Sounds</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\UI\UI2.xml">
+      <Filter>Scripts\UI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\UI\UI2_cw2_elements.xml">
+      <Filter>Scripts\UI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\UI\UI2_cw2_missionobjectives.xml">
+      <Filter>Scripts\UI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\UI\UI2_cw2_notif_popup.xml">
+      <Filter>Scripts\UI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\UI\UI2_cw2_notification.xml">
+      <Filter>Scripts\UI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\UI\UI2_cw2_score.xml">
+      <Filter>Scripts\UI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\UI\UI2_cw2_spectator.xml">
+      <Filter>Scripts\UI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\UI\UI2Textures.xml">
+      <Filter>Scripts\UI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\UI\UI2Textures_360pad.xml">
+      <Filter>Scripts\UI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\UI\UI2Textures_cw2.xml">
+      <Filter>Scripts\UI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\UI\UI2Textures_ps3pad.xml">
+      <Filter>Scripts\UI</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Utils\AIDebugUtils.lua">
+      <Filter>Scripts\Utils</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Utils\Containers.lua">
+      <Filter>Scripts\Utils</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Utils\EntityUtils.lua">
+      <Filter>Scripts\Utils</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Utils\Math.lua">
+      <Filter>Scripts\Utils</Filter>
+    </None>
+    <None Include="..\..\..\GameCrysis2\Scripts\Utils\ZeroG.lua">
+      <Filter>Scripts\Utils</Filter>
+    </None>
+  </ItemGroup>
+</Project>
