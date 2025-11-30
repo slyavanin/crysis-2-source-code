@@ -1,0 +1,46 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "D:/crysis2_src_pc_ps3_x360/Game03/GameDll/**",
+                "D:/crysis2_src_pc_ps3_x360/CryEngine/**"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "windowsSdkVersion": "10.0.26100.0",
+            "cppStandard": "c++11",
+            "cStandard": "c11",
+            "intelliSenseMode": "windows-msvc-x64",
+            "mergeConfigurations": false,
+            "compilerPath": "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x86/cl.exe",
+            "browse": {
+                "path": [
+                    "D:/crysis2_src_pc_ps3_x360/Game03/GameDll/**",
+                    "D:/crysis2_src_pc_ps3_x360/CryEngine/**",
+                    "${workspaceFolder}"
+                ],
+                "limitSymbolsToIncludedHeaders": true
+            }
+        },
+        {
+            "name": "x64",
+            "includePath": [
+                "D:/crysis2_src_pc_ps3_x360/Game03/GameDll/**",
+                "D:/crysis2_src_pc_ps3_x360/CryEngine/**"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "windowsSdkVersion": "10.0.26100.0",
+            "cppStandard": "c++11",
+            "compilerPath": "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe"
+        }
+    ],
+    "version": 4
+}
